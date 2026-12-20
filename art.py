@@ -1,5 +1,5 @@
 # Gouache-style illustrations for the painted map: flat shapes, no outlines. Run `python art.py`; it writes art.svg (inlined into the page).
-# All drawings are our own. Every place in places.json needs one here (w-<id>) and one in icons.py (i-<id>).
+# All drawings are our own. Every place in places.json needs one here (w-<id>).
 import math
 CR, SH, DK, WH, GL = '#f3ead8', '#dccdb1', '#4b5560', '#fffdf8', '#9cc3d5'
 GR, GD, GLT, TR, TD = '#2f8a4c', '#1f6a39', '#62b06c', '#a06c43', '#7c4f2e'

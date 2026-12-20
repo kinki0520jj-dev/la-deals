@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>洛杉矶羊毛地图</title>
-<meta name="claude:search" content="洛杉矶免费与省钱地图原型：选日期、输入邮编，看当天哪些博物馆和景点免费、离你多远、你是否符合条件，以及停车和公交怎么最省。可以收藏、加日历提醒、保存自己看到的优惠线索。黑白线描或水彩手绘地图配手绘地标图标，中文界面。LA freebies map, deal finder.">
+<meta name="claude:search" content="洛杉矶免费与省钱地图原型：选日期、输入邮编，看当天哪些博物馆和景点免费、离你多远、你是否符合条件，以及停车和公交怎么最省。可以收藏、加日历提醒、保存自己看到的优惠线索。水彩手绘地图配手绘地标图标，中文界面。LA freebies map, deal finder.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500&family=Kaushan+Script&family=Patrick+Hand+SC&family=ZCOOL+KuaiLe&family=Noto+Sans+SC:wght@400;700;900&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#17191b);--ink:light-dark(#1e2022,#f1f1ee);--soft:light-dark(#565c61,#b2b7ba);--line:light-dark(#d3d6d8,#42474b);--pop:#ff7a1a;--popink:light-dark(#b04300,#ffa15c);--tint:light-dark(#f2f3f1,#222527)}
@@ -19,31 +19,25 @@ button,.btn{cursor:pointer}.btn{display:inline-flex;align-items:center;text-deco
 .zip{display:flex;gap:10px;align-items:center}.zip input{width:100px}
 .days{display:flex;overflow-x:auto;gap:6px;padding-bottom:12px;scrollbar-width:none}
 .days button{flex:none;line-height:1.25;padding:6px 12px;text-align:center}
+@media(max-width:600px){.days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.days button{padding:6px 0;font-size:15px}}
 .days button span{display:block;font-size:13px}.days [aria-pressed=true]{background:var(--pop);border-color:var(--pop);color:#1d0d00;font-weight:700}
-.mapbox{position:relative;height:clamp(480px,56vw,700px);background:#f7f7f5;color:#1e2022;overflow:hidden;border-block:1.5px solid var(--ink);isolation:isolate}
+.mapbox{position:relative;height:clamp(480px,56vw,700px);background:#f7f2ea;color:#1e2022;overflow:hidden;border-block:1.5px solid var(--ink);isolation:isolate}
 #tiles,#gl,#over{position:absolute;inset:0}#tiles{overflow:hidden}#tiles img{position:absolute;display:block;opacity:.8}#gl{visibility:hidden}#gl.ready{visibility:visible}
 #over{pointer-events:none;overflow:hidden}#over>*{position:absolute;left:0;top:0}#lines{width:100%;height:100%}
 .ic{stroke-linecap:round;stroke-linejoin:round;display:block;overflow:visible}
 .pin{pointer-events:auto;min-height:0;border:0;background:none;padding:0;color:#1e2022;display:grid;justify-items:center;border-radius:12px;will-change:transform}
 .pin::after{content:"";position:absolute;inset:-6px}.pin .ic{transition:transform .18s}.pin:hover .ic,.pin.on .ic{transform:scale(1.18) rotate(-3deg)}
-.pin:not(.free) .ic{filter:grayscale(1) contrast(.85)}
-.pin b,.town,.mine b{font:700 15px/1.1 "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;white-space:nowrap;paint-order:stroke;-webkit-text-stroke:5px #fff;color:#1e2022}
-.pin.free b{font-size:16px;font-weight:900}.pin i{position:absolute;right:-4px;top:-5px;font:700 13px/1 "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;background:#d8400f;color:#fff;border:1.5px solid #fff;border-radius:99px;padding:3px 7px;transform:rotate(7deg)}
-.town{font-size:14px;color:#4a4f54;letter-spacing:.06em}.decor{opacity:.95}.mine{display:grid;justify-items:center}
+.pin b,.mine b,.decor b{font:400 16px/1.1 "Patrick Hand SC","ZCOOL KuaiLe","Noto Sans SC",sans-serif;white-space:nowrap;paint-order:stroke;-webkit-text-stroke:4px #f7f2ea;color:#1f2022}
+.pin.free b{font-size:19px}.pin i{position:absolute;right:-4px;top:-5px;font:700 13px/1 "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;background:#d8400f;color:#fff;border:1.5px solid #fff;border-radius:99px;padding:3px 7px;transform:rotate(7deg)}
+.town{font:400 18px/1.1 "ZCOOL KuaiLe","Noto Sans SC",sans-serif;letter-spacing:.08em;white-space:nowrap;paint-order:stroke;-webkit-text-stroke:4px #f7f2ea;color:#d8456b}.town.alt{color:#7f5cc4}.town.sea{color:#fff;-webkit-text-stroke:0}.decor,.mine{display:grid;justify-items:center}
 .gone{visibility:hidden}
-/* painted look: hand lettering, full colour, no frames */
-.mapbox:has(.wash){background:#f7f2ea}
-.wash .pin:not(.free) .ic{filter:none}.wash .pin b,.wash .mine b,.wash .decor b{font:400 16px/1.1 "Patrick Hand SC","ZCOOL KuaiLe","Noto Sans SC",sans-serif;-webkit-text-stroke:4px #f7f2ea;color:#1f2022;paint-order:stroke;white-space:nowrap}
-.wash .pin.free b{font-size:19px;font-weight:400}.wash .decor{opacity:1;display:grid;justify-items:center}
-.wash .town{font:400 18px/1.1 "ZCOOL KuaiLe","Noto Sans SC",sans-serif;letter-spacing:.08em;color:#d8456b;-webkit-text-stroke:4px #f7f2ea}.wash .town.alt{color:#7f5cc4}.wash .town.sea{color:#fff;-webkit-text-stroke:0}
-.wash .script{font:400 var(--s)/1 "Kaushan Script",cursive;color:#fffdf8;white-space:nowrap;transform:rotate(-5deg)}
+.script{font:400 var(--s)/1 "Kaushan Script",cursive;color:#fffdf8;white-space:nowrap;transform:rotate(-5deg)}
 .shield{display:grid;place-items:center}.shield>*{grid-area:1/1}.shield span{font:700 13px/1 Arial,sans-serif;color:#fff;margin-top:5px;letter-spacing:-.03em}.shield.us span{color:#1f2022;margin-top:2px}
 #card{position:absolute;left:14px;bottom:14px;width:min(380px,calc(100% - 28px));background:#fff;color:#1e2022;border:1.5px solid #1e2022;border-radius:12px;padding:12px 14px;display:grid;grid-template-columns:72px 1fr;gap:4px 14px;align-items:center;z-index:3}#card[hidden]{display:none}
 #card h3{padding-right:34px}#card .act{margin-top:8px}#card button,#card .btn{background:#fff;color:#1e2022;border-color:#b9bec2}#card .x{position:absolute;right:4px;top:4px;border:0;font-size:22px;line-height:1;width:44px}
 #gl .maplibregl-ctrl-group button{min-height:0;padding:0;width:40px;height:40px;border-radius:0}
 .cap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;padding-block:12px}
 .cap strong{font:500 clamp(25px,3.6vw,38px)/1 "EB Garamond",Georgia,serif;letter-spacing:.05em}.cap .act{align-items:center}
-.seg{display:flex}.seg button{border-radius:0;margin-left:-1px}.seg button:first-child{border-radius:8px 0 0 8px;margin:0}.seg button:last-child{border-radius:0 8px 8px 0}
 .bar{display:flex;flex-wrap:wrap;gap:8px;padding-block:14px}.bar [aria-pressed=true],.cap [aria-pressed=true]{background:var(--ink);color:var(--bg)}
 #list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:0 32px}
 .it{border-top:1px solid var(--line);padding-block:16px;display:grid;gap:8px;align-content:start;scroll-margin:20px}
@@ -62,7 +56,7 @@ __ICONS__
 <div class="zip"><label for="zip">我的邮编</label><input id="zip" inputmode="numeric" maxlength="5" placeholder="如 91754" autocomplete="postal-code"></div></div>
 <div class="days" id="days" aria-label="选日期"></div></div>
 <div class="mapbox"><div id="tiles" aria-hidden="true"></div><div id="gl"></div><div id="over"></div><div id="card" hidden></div></div>
-<div class="w cap"><strong>LOS ANGELES</strong><div class="act"><div class="seg" id="look" role="group" aria-label="地图风格"></div><button id="ext" aria-pressed="false">放大市区</button></div></div></header>
+<div class="w cap"><strong>LOS ANGELES</strong><div class="act"><button id="ext" aria-pressed="false">放大市区</button></div></div></header>
 <main class="w"><div class="bar" id="bar"></div><div id="list"></div></main>
 <section class="w sec"><h2 id="evh">当天免费活动</h2><div class="g" id="ev"></div></section>
 <section class="band"><div class="w"><h2>最近的餐饮和商店福利</h2><p class="s">全国连锁的活动，先确认你附近的门店参加。</p><div class="g" id="chains" style="margin-top:14px"></div></div></section>
@@ -72,10 +66,11 @@ __ICONS__
 <section class="w sec"><h2>我看到的线索</h2><p>点下面的词直接去小红书搜。看到好帖，把分享文字粘贴进来保存，只存在你这台设备的浏览器里。</p>
 <div class="act" id="xhs" style="margin-top:14px"></div>
 <textarea id="lead" aria-label="粘贴线索"></textarea><button id="add">保存线索</button><ul id="leads"></ul></section>
-<footer class="w sec s"><p>每天自动核对官网，原来的说明找不到时会标“待确认”。出发前请点官方链接再看一眼。地点位置为近似值，距离为直线距离。没查到节假日安排的地点，圣诞和元旦一律按不开放处理。邮编按所在区域的中心点计算，坐标来自 GeoNames（CC BY 4.0）。线描和水彩底图都用 OpenStreetMap 数据绘制（ODbL），水彩插图为本站自绘，放大后的街道来自 OpenFreeMap 和 OpenMapTiles。</p></footer>
+<footer class="w sec s"><p>每天自动核对官网，原来的说明找不到时会标“待确认”。出发前请点官方链接再看一眼。地点位置为近似值，距离为直线距离。没查到节假日安排的地点，圣诞和元旦一律按不开放处理。邮编按所在区域的中心点计算，坐标来自 GeoNames（CC BY 4.0）。底图用 OpenStreetMap 数据绘制（ODbL），插图为本站自绘，放大后的街道来自 OpenFreeMap 和 OpenMapTiles。</p></footer>
 <script>{
 const Z=__Z__;
 const D=__DATA__;
+try{localStorage.removeItem('look')}catch{} // left over from the old map switcher
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 const WD='日一二三四五六',BY=['SU','MO','TU','WE','TH','FR','SA'];
@@ -85,8 +80,7 @@ const ST=id=>D.status[id]||{status:'pending',why:'还没核对过'};
 // no confirmed holiday hours: treat Dec 25 and Jan 1 as closed rather than promise a free visit
 const P=D.places.map(p=>({...p,x:{'12-25':null,'01-01':null,...p.x}}));
 const CITY=[['圣莫尼卡',34.012,-118.49],['帕萨迪纳',34.156,-118.132],['好莱坞',34.098,-118.327],['比佛利山',34.073,-118.4],['韩国城',34.06,-118.302],['中国城',34.063,-118.238],['蒙特利公园',34.05,-118.124],['阿罕布拉',34.093,-118.127],['长滩',33.79,-118.18],['托伦斯',33.836,-118.34],['伯班克',34.185,-118.315],['格伦代尔',34.147,-118.25],['阿卡迪亚',34.135,-118.04],['罗兰岗',33.979,-117.9],['圣费尔南多谷',34.215,-118.5],['马里布',34.04,-118.7],['安纳海姆',33.836,-117.914],['尔湾',33.69,-117.80],['太平洋',33.87,-118.62]];
-const DECO=[['sail',33.93,-118.56,62],['whale',33.79,-118.53,62],['hill',34.255,-118.08,76],['sign',34.135,-118.325,62],['town',34.045,-118.262,62],['plane',33.942,-118.408,48],['palm',33.975,-118.452,52],['palm',33.72,-118.02,52],['compass',33.72,-118.7,62],['hill',34.29,-118.28,70],['sail',33.66,-118.28,46]];
-// painted look only. [drawing, lat, lng, size, label]: labelled ones are real landmarks; the rest fill gaps and may slide further to find room
+// [drawing, lat, lng, size, label]: labelled ones are real landmarks; the rest fill gaps and may slide further to find room
 const ART=[['title',33.90,-118.80,66],['plane',33.9416,-118.4085,84,'LAX 机场'],['sign',34.1341,-118.3215,84,'好莱坞标志'],['castle',33.8121,-117.919,92,'迪士尼乐园'],['town',34.045,-118.262,72,'市中心'],['ball',34.0739,-118.24,62,'道奇球场'],['guard',33.985,-118.475,66,'威尼斯海滩'],['light',33.7055,-118.294,76,'圣佩德罗灯塔'],['capitol',34.1032,-118.3265,60,'国会唱片大楼'],['hall',34.0553,-118.2498,64,'迪士尼音乐厅'],['camera',34.148,-118.395,54,'影视城'],['umbrella',33.862,-118.402,64,'赫莫萨海滩'],['surf',33.655,-118.003,62,'亨廷顿海滩'],
 ['sun',34.25,-118.83,104],['compass',33.73,-118.86,76],['sail',33.935,-118.59,74],['yacht',33.79,-118.60,74],['whale',33.70,-118.47,70],['hill',34.27,-118.06,96],['palms',33.955,-118.02,118],['car',33.905,-118.305,78],['burger',33.955,-118.205,54],['donut',33.955,-118.352,48],['taco',34.028,-118.165,52],['cone',34.0,-118.375,56],['coffee',34.04,-118.405,44],['orange',33.86,-117.80,66],['palm',34.0,-118.28,74],['palms',33.74,-117.95,100],['palm',34.20,-118.43,78],['palm',33.83,-118.27,70],['hill',34.23,-117.82,90],['sail',33.63,-118.28,66],['palm',34.10,-118.02,74],['cone',33.90,-118.12,50],['palms',34.02,-117.72,100],['sail',33.60,-118.75,70],['yacht',33.98,-119.02,74],['palm',34.24,-118.60,74]];
 const ROAD=[['hwy',5,34.005,-118.155],['hwy',405,33.885,-118.355],['hwy',10,34.072,-118.03],['us',101,34.158,-118.52],['ca',1,34.037,-118.68],['hwy',110,33.94,-118.28],['hwy',210,34.135,-117.96],['hwy',710,33.91,-118.178],['hwy',5,34.22,-118.37],['hwy',605,33.95,-118.103],['hwy',105,33.927,-118.24],['hwy',5,33.76,-117.87],['hwy',405,33.70,-117.95]];
@@ -95,7 +89,7 @@ const key=d=>String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padS
 const hit=(r,d)=>{const day=d.getDate(),w=d.getDay();if(!r.d.includes(w))return false;if(r.n)return Math.ceil(day/7)==r.n;if(r.ffw){const sat=w==6?day:day-1;return sat>=1&&sat<=7}return true};
 const open=(p,d)=>{if(ST(p.id).status!='ok')return[];if(p.x&&p.x[key(d)]===null||SKIP[p.skip]?.(d))return[];return p.r.filter(r=>hit(r,d)).map(r=>{let h=r.h;const e=p.x?.[key(d)];if(e&&h){const a=h.split('-'),b=e.split('-');if(a[0]>=b[1])return null;h=(a[0]>b[0]?a[0]:b[0])+'-'+(a[1]<b[1]?a[1]:b[1])}return{...r,h}}).filter(Boolean)};
 const day0=new Date();day0.setHours(0,0,0,0);const plus=n=>{const d=new Date(day0);d.setDate(d.getDate()+n);return d};
-const st={i:0,f:'free',sel:null,card:null,city:false,look:['ink','wash'].includes(store.get('look'))?store.get('look'):'wash',zip:store.get('zip',''),fav:store.get('fav',[]),me:store.get('me',[]),leads:store.get('leads',[])};
+const st={i:0,f:'free',sel:null,card:null,city:false,zip:store.get('zip',''),fav:store.get('fav',[]),me:store.get('me',[]),leads:store.get('leads',[])};
 const home=()=>Z.find(z=>z[0]==st.zip);
 const ok=r=>!r.who||(r.who=='county'?(home()?home()[3]=='L':null):st.me.includes(r.who));
 const usable=(p,d)=>open(p,d).filter(r=>ok(r)!==false);
@@ -113,7 +107,7 @@ function draw(){
  const rows=P.map(p=>({p,u:usable(p,d),km:hm?mi(hm[1],hm[2],p.la,p.ln):null})).sort((a,b)=>(b.u.length>0)-(a.u.length>0)||(a.km??0)-(b.km??0));
  const free=rows.filter(r=>r.u.length),who=store.get('zip','')&&hm?(hm[3]=='L'?'，已按 LA 县居民计算':'，你的邮编不在 LA 县，居民专享已隐藏'):'';
  $('sum').textContent=`${st.i?lab(d):'今天'}有 ${free.length} 处可免费进${who}`;
- $('days').innerHTML=Array.from({length:21},(_,i)=>{const q=plus(i);return`<button data-i="${i}" aria-pressed="${i==st.i}"><span>${i?'周'+WD[q.getDay()]:'今天'}</span>${q.getMonth()+1}/${q.getDate()}</button>`}).join('');
+ $('days').innerHTML=Array.from({length:7},(_,i)=>{const q=plus(i);return`<button data-i="${i}" aria-pressed="${i==st.i}"><span>${i?'周'+WD[q.getDay()]:'今天'}</span>${q.getMonth()+1}/${q.getDate()}</button>`}).join('');
  $('bar').innerHTML=[['free','当天免费'],['all','全部地点'],['fav','我的收藏']].map(([k,t])=>`<button data-f="${k}" aria-pressed="${st.f==k}">${t}</button>`).join('')+[['bofa','我有美国银行卡'],['ebt','我有 EBT']].map(([k,t])=>`<button data-me="${k}" aria-pressed="${st.me.includes(k)}">${t}</button>`).join('');
  const say=(p,u,nx=next(p),b=u.length?best(u):nx&&best(nx[1]))=>{const z=ST(p.id);return z.status=='closed'?'暂时关闭：'+z.why:z.status=='pending'?'待确认：'+(z.why||'')+'，暂不计入免费':u.length?u.map(r=>(r.h||'开放时间看官网')+(r.who?`（${WHO[r.who]}）`:'（人人免费）')).join('；'):nx?`下次免费：${lab(nx[0])} ${b.h||''}${b.who?`（${WHO[b.who]}）`:''}`:'你的条件下近期没有免费时段'};
  const show=rows.filter(r=>st.f=='all'||(st.f=='free'?r.u.length:st.fav.includes(r.p.id)));
@@ -125,14 +119,14 @@ function draw(){
  $('ev').innerHTML=ev.map(e=>`<div><h3>${lnk(e.u,e.n)}</h3><p>${esc(e.h||'时间看原页')}${e.rsvp?'，要先登记':''}</p><p class="s">线索来自 ${lnk(e.via,'We Like L.A.')}</p></div>`).join('')||'<p>这天还没收集到。活动一般提前几天公布。</p>';
  now=rows.map(r=>({...r,line:say(r.p,r.u)}));paint();
 }
-// Two drawn base maps (map/ink, map/wash), icons on top. MapLibre adds zooming; without it the same drawing shows as a still picture.
+// The painted base map (map/wash) with icons on top. MapLibre adds zooming; without it the same drawing shows as a still picture.
 let gl=null,now=[],nodes=[],last=0;
 const VIEW={all:[[-118.60,33.745],[-118.06,34.235]],city:[[-118.49,34.00],[-118.22,34.14]]};
 const PAD={padding:{top:56,bottom:30,left:40,right:40}};
 const view=()=>VIEW[st.city?'city':'all'];
 const FREE=[[-119.9,33.1],[-116.6,34.9]];
-const PAPER='#f7f7f5',CREAM='#f7f2ea',BASE=new URL('map/',location.href).href;
-const ic=(k,w)=>`<svg class="ic" width="${w}" height="${w}" aria-hidden="true"><use href="#${st.look=='wash'?'w':'i'}-${k}"/></svg>`;
+const CREAM='#f7f2ea',BASE=new URL('map/',location.href).href;
+const ic=(k,w)=>`<svg class="ic" width="${w}" height="${w}" aria-hidden="true"><use href="#w-${k}"/></svg>`;
 const nav=p=>'https://www.google.com/maps/dir/?'+new URLSearchParams({api:1,destination:p.a});
 const size=()=>[$('over').clientWidth||700,$('over').clientHeight||460];
 const merc=(x,y)=>[(x+180)/360,(1-Math.asinh(Math.tan(y*Math.PI/180))/Math.PI)/2];
@@ -143,24 +137,22 @@ function still(){ // same framing as MapLibre's fitBounds
 }
 function tiles(){
  if($('gl').classList.contains?.('ready')){$('tiles').innerHTML='';return}
- const v=still(),z=v.z>9.6?11:10,[x0,x1,y0,y1]=st.look=='wash'?(z==11?[343,357,813,822]:[171,178,406,411]):z==11?[346,355,815,820]:[173,177,407,410],s=v.k/2**z;
+ const v=still(),z=v.z>9.6?11:10,[x0,x1,y0,y1]=z==11?[343,357,813,822]:[171,178,406,411],s=v.k/2**z;
  const[W,H]=size();let o='';
- for(let x=x0;x<=x1;x++)for(let y=y0;y<=y1;y++){const l=v.ox+x*s,t=v.oy+y*s;if(l<W&&t<H&&l+s>0&&t+s>0)o+=`<img alt="" src="${BASE}${st.look}/${z}/${x}/${y}.webp" style="left:${l}px;top:${t}px;width:${s+.5}px;height:${s+.5}px">`}
+ for(let x=x0;x<=x1;x++)for(let y=y0;y<=y1;y++){const l=v.ox+x*s,t=v.oy+y*s;if(l<W&&t<H&&l+s>0&&t+s>0)o+=`<img alt="" src="${BASE}wash/${z}/${x}/${y}.webp" style="left:${l}px;top:${t}px;width:${s+.5}px;height:${s+.5}px">`}
  $('tiles').innerHTML=o;
 }
 function pins(){
- const[W]=size(),big=W>700,art=st.look=='wash',near=(gl?gl.getZoom():still().z)>10,hm=home();nodes=[];let o='<svg id="lines" aria-hidden="true"></svg>';
+ const[W]=size(),big=W>700,near=(gl?gl.getZoom():still().z)>10,hm=home();nodes=[];let o='<svg id="lines" aria-hidden="true"></svg>';
  const add=(n,html)=>{nodes.push({dx:0,dy:0,...n});o+=html};
  const tw=(t,f)=>[...t].reduce((a,ch)=>a+(ch>'\u2e80'?f:f*.56),6);
- now.forEach(r=>{const f=r.u.length>0,on=r.p.id==st.sel,w=art?(near?(big?80:66)-(f?0:14):f?(big?70:50):(big?50:34)):near?(big?64:54)-(f?0:12):f?(big?58:46):(big?38:30),lab=f||on||near||W>1000;
-  add({x:r.p.ln,y:r.p.la,w:Math.max(w,lab?tw(r.p.s,(f?16:15)+(art?f?3:1:0))+4:0),h:w+(lab?18:0)+(f?8:0),f,id:r.p.id},`<button title="${esc(r.p.n)}" class="pin ${f?'free':''} ${on?'on':''}" data-c="${r.p.id}" aria-label="${esc(r.p.n+'，'+(f?'当天免费':'当天不免费'))}">${ic(r.p.id,w)}${lab?`<b>${esc(r.p.s)}</b>`:''}${f?'<i>免费</i>':''}</button>`)});
+ now.forEach(r=>{const f=r.u.length>0,on=r.p.id==st.sel,w=near?(big?80:66)-(f?0:14):f?(big?70:50):(big?50:34),lab=f||on||near||W>1000;
+  add({x:r.p.ln,y:r.p.la,w:Math.max(w,lab?tw(r.p.s,f?19:16)+4:0),h:w+(lab?18:0)+(f?8:0),f,id:r.p.id},`<button title="${esc(r.p.n)}" class="pin ${f?'free':''} ${on?'on':''}" data-c="${r.p.id}" aria-label="${esc(r.p.n+'，'+(f?'当天免费':'当天不免费'))}">${ic(r.p.id,w)}${lab?`<b>${esc(r.p.s)}</b>`:''}${f?'<i>免费</i>':''}</button>`)});
  if(hm)add({x:hm[2],y:hm[1],w:56,h:big?63:55,me:1},`<div class="mine">${ic('home',big?46:38)}<b>我家附近</b></div>`);
- const towns=()=>CITY.forEach(([t,y,x],i)=>add({x,y,w:tw(t,art?19:15),h:art?20:17,town:1,reach:art?26:0},`<div class="town ${t=='太平洋'?'sea':i%2?'alt':''}">${t}</div>`));
- if(art){
-  const q=big?1:.72;
-  ART.forEach(([k,y,x,w,t],i)=>{if(i==4)towns();w*=q;const s=k=='title',tag=t&&(big||near);add({x,y,w:s?w*4.6:Math.max(w,tag?tw(t,16):0),h:s?w*1.3:w+(tag?17:0),deco:1,real:!!t,whole:s,line:tag,reach:k=='sign'?140:tag?95:t?45:big?130:50},`<div class="decor">${s?`<div class="script" style="--s:${w}px">Los Angeles</div>`:ic('d-'+k,w)+(tag?`<b>${t}</b>`:'')}</div>`)});
-  ROAD.forEach(([k,n,y,x])=>add({x,y,w:30,h:30,deco:1,real:1,reach:18},`<div class="decor shield ${k}">${ic('d-'+k,32)}<span>${n}</span></div>`));
- }else{DECO.forEach(([k,y,x,w])=>{w*=big?1:.75;add({x,y,w,h:w,deco:1},`<div class="decor">${ic('d-'+k,w)}</div>`)});towns()}
+ const towns=()=>CITY.forEach(([t,y,x],i)=>add({x,y,w:tw(t,19),h:20,town:1,reach:26},`<div class="town ${t=='太平洋'?'sea':i%2?'alt':''}">${t}</div>`));
+ const q=big?1:.72;
+ ART.forEach(([k,y,x,w,t],i)=>{if(i==4)towns();w*=q;const s=k=='title',tag=t&&(big||near);add({x,y,w:s?w*4.6:Math.max(w,tag?tw(t,16):0),h:s?w*1.3:w+(tag?17:0),deco:1,real:!!t,whole:s,line:tag,reach:k=='sign'?140:tag?95:t?45:big?130:50},`<div class="decor">${s?`<div class="script" style="--s:${w}px">Los Angeles</div>`:ic('d-'+k,w)+(tag?`<b>${t}</b>`:'')}</div>`)});
+ ROAD.forEach(([k,n,y,x])=>add({x,y,w:30,h:30,deco:1,real:1,reach:18},`<div class="decor shield ${k}">${ic('d-'+k,32)}<span>${n}</span></div>`));
  $('over').innerHTML=o;last=0;place(true);
 }
 // put every icon at its spot, then push overlapping ones apart; a short line points back to the real spot
@@ -177,14 +169,14 @@ function place(fresh){
    if(fresh)mv.forEach(n=>{if(n.ax>0&&n.ax<W&&n.ay>0&&n.ay<H){n.dx=Math.min(Math.max(n.dx,n.w/2+4-n.ax),W-n.w/2-4-n.ax);n.dy=Math.min(Math.max(n.dy,n.h/2+9-n.ay),H-n.h/2-4-n.ay)}});
   }
  }
- const box=st.look=='wash'?[[W-62,0,W,150],[W-150,H-38,W,H]]:[];let L=''; // painted look keeps clear of the buttons and the credit
- const art=st.look=='wash',clash=b=>box.some(q=>b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1]),at=(n,m=0)=>{const x=n.ax+n.dx,y=n.ay+n.dy;return[x-n.w/2-m,y-n.h/2-m,x+n.w/2+m,y+n.h/2+m]},off=b=>b[0]<2||b[1]<2||b[2]>W-2||b[3]>H-2;
+ const box=[[W-62,0,W,150],[W-150,H-38,W,H]];let L=''; // keep clear of the buttons and the credit
+ const clash=b=>box.some(q=>b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1]),at=(n,m=0)=>{const x=n.ax+n.dx,y=n.ay+n.dy;return[x-n.w/2-m,y-n.h/2-m,x+n.w/2+m,y+n.h/2+m]},off=b=>b[0]<2||b[1]<2||b[2]>W-2||b[3]>H-2;
  nodes.forEach((n,i)=>{const e=el[i+1];let b=at(n),hide=false;
   if(n.deco||n.town){
-   const bad=()=>clash(at(n,art&&!n.town?2:0))||(n.ax>0&&n.ax<W&&n.ay>0&&n.ay<H&&off(at(n)));
-   // painted look: slide to the nearest free spot, ring by ring
+   const bad=()=>clash(at(n,n.town?0:2))||(n.ax>0&&n.ax<W&&n.ay>0&&n.ay<H&&off(at(n)));
+   // slide to the nearest free spot, ring by ring
    if(fresh&&n.reach){n.dx=n.dy=0;for(let r=9;bad()&&r<=n.reach;r+=9)for(let k=0;k<12;k++){n.dx=r*Math.cos(k*Math.PI/6);n.dy=r*Math.sin(k*Math.PI/6);if(!bad())break}b=at(n)}
-   hide=(n.deco&&z>(n.real?13.6:11.4))||(n.town&&z>11.8)||clash(b)||(!art&&off(b))||(art&&fresh&&bad())||(n.whole&&off(b))}
+   hide=(n.deco&&z>(n.real?13.6:11.4))||(n.town&&z>11.8)||clash(b)||(fresh&&bad())||(n.whole&&off(b))}
   else if(Math.hypot(n.dx,n.dy)>Math.min(n.w,n.h)*.42)L+=`M${n.ax.toFixed(1)} ${n.ay.toFixed(1)}L${(n.ax+n.dx).toFixed(1)} ${(n.ay+n.dy).toFixed(1)}`;
   const x=n.ax+n.dx,y=n.ay+n.dy;
   if(n.line&&!hide&&Math.hypot(n.dx,n.dy)>n.h*.5)L+=`M${n.ax.toFixed(1)} ${n.ay.toFixed(1)}L${(n.ax+n.dx).toFixed(1)} ${(n.ay+n.dy).toFixed(1)}`;
@@ -198,42 +190,29 @@ function card(){
  const r=st.card&&now.find(r=>r.p.id==st.card),c=$('card');c.hidden=!r;if(!r)return;
  c.innerHTML=`${ic(r.p.id,72)}<div><h3>${esc(r.p.n)}</h3><p>${esc(r.line)}</p></div><button class="x" data-x="1" aria-label="关闭">×</button><div class="act" style="grid-column:1/-1"><button data-p="${r.p.id}">看详情</button><a class="btn" target="_blank" rel="noopener" href="${esc(nav(r.p))}">导航</a></div>`;
 }
-const LOOKS={wash:'水彩',ink:'线描'};
-function swap(k){if(k==st.look)return;st.look=k;store.set('look',k);look();draw()}
-function look(){
- $('look').innerHTML=Object.entries(LOOKS).map(([k,t])=>`<button data-l="${k}" aria-pressed="${st.look==k}">${t}</button>`).join('');
- $('over').classList.toggle('wash',st.look=='wash');
- if(gl)gl.getStyle().layers.forEach(l=>{const m=l.metadata?.look;if(m)gl.setLayoutProperty(l.id,'visibility',m==st.look?'visible':'none')});else tiles();
-}
 function layers(){
- const vis=k=>({visibility:st.look==k?'visible':'none'}),fade=(a,b,to)=>['interpolate',['linear'],['zoom'],a,1-to,b,to],w=(...a)=>['interpolate',['exponential',1.5],['zoom'],...a],cls=(...c)=>['in',['get','class'],['literal',c]];
- const road=(look,id,c,color,width,extra={})=>({id:look+id,metadata:{look},type:'line',source:'osm','source-layer':'transportation',minzoom:11.4,filter:['all',['==',['geometry-type'],'LineString'],cls(...c)],layout:{...vis(look),'line-cap':'round','line-join':'round'},paint:{'line-color':color,'line-width':width,'line-opacity':fade(11.4,12.2,1),...extra}});
- const fill=(look,id,src,color,filter)=>({id:look+id,metadata:{look},type:'fill',source:'osm','source-layer':src,minzoom:11,...(filter?{filter}:{}),layout:vis(look),paint:{'fill-color':color}});
- const ras=(look,a,b,top=1)=>({id:look,metadata:{look},type:'raster',source:look,layout:vis(look),paint:{'raster-opacity':['interpolate',['linear'],['zoom'],a,top,b,0],'raster-fade-duration':150}});
- const pink=(id,c,color,width)=>road('wash',id,c,color,width,{'line-opacity':fade(11.4,11.7,1)}),name=(look,ink,halo)=>[
-  {id:look+'street',metadata:{look},type:'symbol',source:'osm','source-layer':'transportation_name',minzoom:12.6,filter:['!',cls('path','service','track')],layout:{...vis(look),'symbol-placement':'line','text-field':['get','name'],'text-font':['Noto Sans Regular'],'text-size':w(12,12,17,15)},paint:{'text-color':ink,'text-halo-color':halo,'text-halo-width':2}},
-  {id:look+'area',metadata:{look},type:'symbol',source:'osm','source-layer':'place',minzoom:11.6,filter:cls('city','town','suburb','neighbourhood'),layout:{...vis(look),'text-field':['coalesce',['get','name:latin'],['get','name']],'text-font':['Noto Sans Bold'],'text-size':14,'text-letter-spacing':.08},paint:{'text-color':look=='wash'?'#b8335a':ink,'text-halo-color':halo,'text-halo-width':2}}];
- const hi=['motorway','trunk'],mid=['primary','secondary','tertiary'],lo=['minor','service'];
- return[{id:'bg',metadata:{look:'ink'},type:'background',layout:vis('ink'),paint:{'background-color':PAPER}},{id:'bg2',metadata:{look:'wash'},type:'background',layout:vis('wash'),paint:{'background-color':CREAM}},
-  fill('ink','water','water','#cde1ea'),
-  fill('wash','green','landcover','#3c9357',cls('wood','grass')),fill('wash','water','water','#4882b6'),
-  road('ink','lo',lo,'#85898d',w(12,.5,15,1.6,18,7)),road('ink','mid',mid,'#3c3f42',w(11,.8,15,3,18,11)),road('ink','hi',hi,'#1e2022',w(11,2,15,5,18,16)),
-  ras('ink',11.7,12.4,.78),
-  pink('lo',lo,'#f1dfd8',w(12,.8,15,4,18,14)),pink('mid',mid,'#f8cdd3',w(11,1.6,15,7,18,20)),pink('hi',hi,'#f5aab8',w(11,4,15,11,18,24)),ras('wash',11.6,12.2),
-  ...name('ink','#33373a','#fff'),...name('wash','#4a3f42',CREAM)];
+ const fade=(a,b,to)=>['interpolate',['linear'],['zoom'],a,1-to,b,to],w=(...a)=>['interpolate',['exponential',1.5],['zoom'],...a],cls=(...c)=>['in',['get','class'],['literal',c]];
+ const road=(id,c,color,width)=>({id,type:'line',source:'osm','source-layer':'transportation',minzoom:11.4,filter:['all',['==',['geometry-type'],'LineString'],cls(...c)],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':color,'line-width':width,'line-opacity':fade(11.4,11.7,1)}});
+ const fill=(id,src,color,filter)=>({id,type:'fill',source:'osm','source-layer':src,minzoom:11,...(filter?{filter}:{}),paint:{'fill-color':color}});
+ const name=(id,src,color,minzoom,filter,layout)=>({id,type:'symbol',source:'osm','source-layer':src,minzoom,filter,layout,paint:{'text-color':color,'text-halo-color':CREAM,'text-halo-width':2}});
+ return[{id:'bg',type:'background',paint:{'background-color':CREAM}},
+  fill('green','landcover','#3c9357',cls('wood','grass')),fill('water','water','#4882b6'),
+  road('lo',['minor','service'],'#f1dfd8',w(12,.8,15,4,18,14)),road('mid',['primary','secondary','tertiary'],'#f8cdd3',w(11,1.6,15,7,18,20)),road('hi',['motorway','trunk'],'#f5aab8',w(11,4,15,11,18,24)),
+  {id:'wash',type:'raster',source:'wash',paint:{'raster-opacity':fade(11.6,12.2,0),'raster-fade-duration':150}},
+  name('street','transportation_name','#4a3f42',12.6,['!',cls('path','service','track')],{'symbol-placement':'line','text-field':['get','name'],'text-font':['Noto Sans Regular'],'text-size':w(12,12,17,15)}),
+  name('area','place','#b8335a',11.6,cls('city','town','suburb','neighbourhood'),{'text-field':['coalesce',['get','name:latin'],['get','name']],'text-font':['Noto Sans Bold'],'text-size':14,'text-letter-spacing':.08})];
 }
 function street(){
  const v='https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.1/dist/maplibre-gl.',c=document.createElement('link'),j=document.createElement('script');
  Object.assign(c,{rel:'stylesheet',href:v+'css',crossOrigin:'anonymous',integrity:'sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK'});
  Object.assign(j,{src:v+'js',crossOrigin:'anonymous',integrity:'sha384-nXMl9YiLoSG5KBPTFgvxVuIqQQcqIvo0bFrvoEaGJC6r7IibIzF1S36Zbf/sKBtL'});
  j.onload=()=>{try{
-  const drawn=(k,bounds)=>({type:'raster',tiles:[`${BASE}${k}/{z}/{x}/{y}.webp`],tileSize:256,minzoom:9,maxzoom:11,bounds,attribution:'&copy; OpenStreetMap'});
-  const m=new maplibregl.Map({container:'gl',style:{version:8,glyphs:'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',sources:{osm:{type:'vector',url:'https://tiles.openfreemap.org/planet'},ink:drawn('ink',[-119.05,33.60,-117.45,34.40]),wash:drawn('wash',[-119.6,33.32,-117.1,34.62])},layers:layers()},
+  const m=new maplibregl.Map({container:'gl',style:{version:8,glyphs:'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',sources:{osm:{type:'vector',url:'https://tiles.openfreemap.org/planet'},wash:{type:'raster',tiles:[BASE+'wash/{z}/{x}/{y}.webp'],tileSize:256,minzoom:9,maxzoom:11,bounds:[-119.6,33.32,-117.1,34.62],attribution:'&copy; OpenStreetMap'}},layers:layers()},
    bounds:view(),fitBoundsOptions:PAD,minZoom:8.2,maxZoom:17,maxBounds:FREE,dragRotate:false,pitchWithRotate:false,cooperativeGestures:true,attributionControl:{compact:true},locale:{'CooperativeGesturesHandler.WindowsHelpText':'按住 Ctrl 再滚动可缩放地图','CooperativeGesturesHandler.MacHelpText':'按住 ⌘ 再滚动可缩放地图','CooperativeGesturesHandler.MobileHelpText':'用两根手指移动地图','NavigationControl.ZoomIn':'放大','NavigationControl.ZoomOut':'缩小','GeolocateControl.FindMyLocation':'显示我的位置'}});
   m.touchZoomRotate.disableRotation();
   m.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-right');
   m.addControl(new maplibregl.GeolocateControl({positionOptions:{enableHighAccuracy:true},fitBoundsOptions:{maxZoom:12}}),'top-right');
-  const go=()=>{if(gl)return;gl=m;m.getCanvasContainer().append($('over'));$('gl').classList.add('ready');tiles();look();pins()};
+  const go=()=>{if(gl)return;gl=m;m.getCanvasContainer().append($('over'));$('gl').classList.add('ready');tiles();pins()};
   m.once('idle',go);m.once('load',()=>setTimeout(go,2500));
   m.on('move',()=>gl&&place());m.on('zoomend',()=>gl&&pins());
  }catch(e){gl=null;console.warn('zoomable map unavailable',e)}};
@@ -241,13 +220,13 @@ function street(){
 }
 function leads(){$('leads').innerHTML=st.leads.map((l,i)=>{const u=(l.t.match(/https?:\/\/[^\s，。]+/)||[])[0];return`<li><span>${esc(l.t)}<br><span class="s">${esc(l.d)}${u?` <a href="${esc(u)}" target="_blank" rel="noopener">打开原帖</a>`:''}</span></span><button data-del="${i}">删除</button></li>`}).join('')}
 const flip=(k,v)=>{st[k]=st[k].includes(v)?st[k].filter(x=>x!=v):[...st[k],v];store.set(k,st[k]);draw()};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-i],[data-f],[data-me],[data-fav],[data-p],[data-del],[data-c],[data-l],[data-x]');if(!b)return;const q=b.dataset;
- if(q.c){st.card=st.sel=q.c;paint();$('over').querySelector(`[data-c="${q.c}"]`)?.focus({preventScroll:true})}else if(q.x){st.card=st.sel=null;paint()}else if(q.l){swap(q.l)}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-i],[data-f],[data-me],[data-fav],[data-p],[data-del],[data-c],[data-x]');if(!b)return;const q=b.dataset;
+ if(q.c){st.card=st.sel=q.c;paint();$('over').querySelector(`[data-c="${q.c}"]`)?.focus({preventScroll:true})}else if(q.x){st.card=st.sel=null;paint()}
  else if(q.i){const x=$('days').scrollLeft;st.i=+q.i;st.sel=st.card=null;draw();$('days').scrollLeft=x;$('days').children[st.i].focus({preventScroll:true})}else if(q.f){st.f=q.f;draw()}else if(q.me)flip('me',q.me);else if(q.fav)flip('fav',q.fav);
  else if(q.p){st.sel=q.p;if(!P.find(p=>p.id==q.p)||!usable(P.find(p=>p.id==q.p),plus(st.i)).length)st.f='all';draw();$('p-'+q.p)?.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
  else if(q.del){st.leads.splice(+q.del,1);store.set('leads',st.leads);leads()}});
 $('zip').value=st.zip;$('zip').addEventListener('input',e=>{const v=e.target.value.replace(/\D/g,'');e.target.value=v;st.zip=v;store.set('zip',v);draw();if(v.length==5&&!home())$('sum').textContent='这个邮编不在南加州范围内，请检查'});
-$('ext').addEventListener('click',()=>{st.city=!st.city;$('ext').setAttribute('aria-pressed',st.city);$('ext').textContent=st.city?'看全图':'放大市区';draw();gl?.fitBounds(view(),PAD);look()});
+$('ext').addEventListener('click',()=>{st.city=!st.city;$('ext').setAttribute('aria-pressed',st.city);$('ext').textContent=st.city?'看全图':'放大市区';draw();gl?gl.fitBounds(view(),PAD):tiles()});
 $('xhs').innerHTML=['洛杉矶 免费活动','洛杉矶 优惠','洛杉矶 买一送一','洛杉矶 新店 打折','LA 博物馆 免费日'].map(k=>`<a class="btn" target="_blank" rel="noopener" href="https://www.xiaohongshu.com/search_result?keyword=${encodeURIComponent(k)}">搜“${k}”</a>`).join('');
 $('lead').value=store.get('draft','');$('lead').addEventListener('input',e=>store.set('draft',e.target.value));
 $('add').addEventListener('click',()=>{const t=$('lead').value.trim();if(!t)return;st.leads.unshift({t,d:lab(new Date())+' 保存'});store.set('leads',st.leads);$('lead').value='';store.set('draft','');leads()});
@@ -260,6 +239,6 @@ const m1=new Date(day0.getFullYear(),day0.getMonth()+1,1);
 $('pass').innerHTML=D.passes.map(({id,n:a,t:b,u,remind})=>{const z=ST(id),c=remind&&{t:'图书馆 Discover & Go 放新票',rr:'FREQ=MONTHLY;BYMONTHDAY=1'};return`<div><h3>${a}</h3><p>${z.status=='ok'?b:'待确认：官网内容有变，先看官方说明。'}</p><div class="act" style="margin-top:10px"><a class="btn" href="${u}" target="_blank" rel="noopener">官方说明</a>${c?`<a class="btn" target="_blank" rel="noopener" href="${esc(gcal(c.t,m1,'',c.rr,u))}">每月 1 日提醒我</a>`:''}</div></div>`}).join('');
 const age=(Date.now()-new Date(D.at))/864e5,pen=[...D.places,...D.passes].filter(p=>ST(p.id).status=='pending').length;
 $('fresh').textContent=`${md(D.at)} ${D.at.slice(11,16)} 自动核对${pen?`，${pen} 条待确认`:''}${age>3?'。数据已超过 3 天没更新，出发前请看官网':''}`;
-draw();look();leads();street();const ro=new ResizeObserver(()=>{tiles();place(true);pins()});ro.observe($('gl'));
+draw();tiles();leads();street();const ro=new ResizeObserver(()=>{tiles();place(true);pins()});ro.observe($('gl'));
 window.__t={P,open,hit};
 }</script></body></html>

@@ -12,6 +12,6 @@
 
 ## Map drawings
 
-- `icons.py` draws the icons of the line map, `art.py` those of the painted map; run them after editing, they write `icons.svg` and `art.svg`. A new place in `places.json` needs an icon with the same id in both.
-- `map/ink` (line map) and `map/wash` (painted map) are drawn from OpenStreetMap data (ODbL).
-- To redraw them: `cd tools && python dl.py && python render.py ../map && python paint.py ../map` (needs Pillow and opencv-python).
+- `art.py` draws the icons; run it after editing, it writes `art.svg`. A new place in `places.json` needs a drawing there with the id `w-<place id>` (key `<place id>` in `art.py`).
+- `map/wash` (the painted map) is drawn from OpenStreetMap data (ODbL).
+- To redraw it: `cd tools && python dl.py && python paint.py ../map` (needs Pillow and opencv-python).

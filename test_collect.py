@@ -68,28 +68,24 @@ class MapFiles(unittest.TestCase):
     def test_every_place_has_an_icon(self):
         import json, pathlib
         here = pathlib.Path(__file__).parent
-        svg = (here / "icons.svg").read_text("utf8")
         places = json.loads((here / "places.json").read_text("utf8"))["places"]
         self.assertGreater(len(places), 10)
-        self.assertEqual([p["id"] for p in places if f'id="i-{p["id"]}"' not in svg], [])
         art = (here / "art.svg").read_text("utf8")
         self.assertEqual([p["id"] for p in places if f'id="w-{p["id"]}"' not in art], [])
 
     def test_every_decoration_on_the_page_is_drawn(self):
         import pathlib, re
         here = pathlib.Path(__file__).parent
-        page, art, svg = ((here / f).read_text("utf8") for f in ("template.html", "art.svg", "icons.svg"))
+        page, art = ((here / f).read_text("utf8") for f in ("template.html", "art.svg"))
         row = lambda n: set(re.findall(r"\['([a-z]+)',", page.split(f"const {n}=[", 1)[1].split("]];", 1)[0]))
         want = (row("ART") | row("ROAD")) - {"title"}
         self.assertGreater(len(want), 20)
         self.assertEqual([k for k in want if f'id="w-d-{k}"' not in art], [])
-        self.assertEqual([k for k in row("DECO") if f'id="i-d-{k}"' not in svg], [])
 
     def test_base_maps_are_complete(self):
         import pathlib
         m = pathlib.Path(__file__).parent / "map"
-        for look, z, xs, ys in (("ink", 10, range(173, 178), range(407, 411)), ("ink", 11, range(346, 356), range(815, 821)),
-                                ("wash", 10, range(171, 179), range(406, 412)), ("wash", 11, range(343, 358), range(813, 823))):
+        for look, z, xs, ys in (("wash", 10, range(171, 179), range(406, 412)), ("wash", 11, range(343, 358), range(813, 823))):
             self.assertEqual([(look, z, x, y) for x in xs for y in ys if not (m / look / str(z) / str(x) / f"{y}.webp").exists()], [])
 
 
