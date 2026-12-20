@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T09:25-08:00",
+ "at": "2026-12-20T09:30-08:00",
  "status": {
   "broad": {
    "status": "ok",
@@ -71,15 +71,9 @@
    "err": "读不到：HTTP Error 403: Forbidden"
   },
   "uscpam": {
-   "status": "pending",
-   "why": "官网上找不到原来的免费或价格说明",
+   "status": "ok",
    "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20",
-   "gone": [
-    "Every Second Sunday Free",
-    "11AM . 5PM",
-    "Free parking is available"
-   ]
+   "ok_on": "2026-12-20"
   },
   "smhm": {
    "status": "ok",
@@ -220,10 +214,16 @@
    }
   ]
  },
- "feed_errors": {
-  "metro": "返回的不是订阅内容"
- },
+ "feed_errors": {},
  "changes": [
+  {
+   "on": "2026-12-20",
+   "id": "uscpam",
+   "n": "USC 亚太博物馆",
+   "from": "pending",
+   "to": "ok",
+   "why": "核对通过"
+  },
   {
    "on": "2026-12-20",
    "id": "uscpam",
