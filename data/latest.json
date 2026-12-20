@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T00:30-08:00",
+ "at": "2026-12-20T01:13-08:00",
  "status": {
   "broad": {
    "status": "ok",
@@ -60,7 +60,8 @@
   "descanso": {
    "status": "ok",
    "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "ok_on": "2026-12-20",
+   "err": "读不到：<urlopen error timed out>"
   },
   "simon": {
    "status": "ok",
@@ -71,14 +72,21 @@
    "err": "读不到：HTTP Error 403: Forbidden"
   },
   "uscpam": {
-   "status": "ok",
+   "status": "pending",
+   "why": "官网上找不到原来的免费或价格说明",
    "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "ok_on": "2026-12-20",
+   "gone": [
+    "Every Second Sunday Free",
+    "11AM . 5PM",
+    "Free parking is available"
+   ]
   },
   "smhm": {
    "status": "ok",
    "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "ok_on": "2026-12-20",
+   "err": "读不到：<urlopen error timed out>"
   },
   "library": {
    "status": "ok",
@@ -215,8 +223,18 @@
    }
   ]
  },
- "feed_errors": {},
+ "feed_errors": {
+  "metro": "返回的不是订阅内容"
+ },
  "changes": [
+  {
+   "on": "2026-12-20",
+   "id": "uscpam",
+   "n": "USC 亚太博物馆",
+   "from": "ok",
+   "to": "pending",
+   "why": "官网上找不到原来的免费或价格说明"
+  },
   {
    "on": "2026-12-20",
    "id": "uscpam",
