@@ -12,7 +12,6 @@
 
 ## Map drawings
 
-- `icons.py` draws the place icons; run it after editing, it writes `icons.svg`. A new place in `places.json` needs an icon with the same id.
-- `map/ink` is drawn from OpenStreetMap data (ODbL). `map/wash` is a cut-out of Stamen Design's Watercolor tiles (CC BY 3.0, data by OpenStreetMap).
-- To redraw them: `cd tools && mkdir mvt && python dl.py && python render.py ../map` (needs Pillow).
-- The pixel map is drawn on GitHub by `.github/workflows/pixel-map.yml` with [tinyworlds](https://github.com/nihey/tinyworlds) (MIT) from OpenStreetMap, Overture Maps and LA County data. Push the branch `pixel-build` to redraw it; the tiles land on the branch `pixel-map` and the daily job copies them into the site. To see them locally, copy that branch's `pix` folder to `map/pix`.
+- `icons.py` draws the icons of the line map, `art.py` those of the painted map; run them after editing, they write `icons.svg` and `art.svg`. A new place in `places.json` needs an icon with the same id in both.
+- `map/ink` (line map) and `map/wash` (painted map) are drawn from OpenStreetMap data (ODbL).
+- To redraw them: `cd tools && python dl.py && python render.py ../map && python paint.py ../map` (needs Pillow and opencv-python).

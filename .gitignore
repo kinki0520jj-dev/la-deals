@@ -4,6 +4,4 @@ data/*.tmp
 __pycache__/
 site/
 tools/mvt/
-tools/wc/
 tools/*.png
-map/pix/

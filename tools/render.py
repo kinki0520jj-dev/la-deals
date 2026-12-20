@@ -1,4 +1,4 @@
-# Draws the poster-style street tiles from OpenStreetMap data, and packs the watercolor tiles.
+# Draws the poster-style line map (map/ink) from OpenStreetMap data.
 import os,sys,math
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import mvt
@@ -53,10 +53,3 @@ def cut(im,name,z,x0,y0,px,q):
 for z in(9,10,11):
     im,x0,y0,x1,y1=mosaic(z,512);im=feather(im,z,x0,y0,x1,y1,512);cut(im,'ink',z,x0,y0,512,62)
     if z==10: im.save('ink10.png')
-for z in(9,10,11,12):
-    T=rng(z);x0=min(t[1] for t in T);x1=max(t[1] for t in T)+1;y0=min(t[2] for t in T);y1=max(t[2] for t in T)+1
-    im=Image.new('RGB',((x1-x0)*256,(y1-y0)*256))
-    for _,x,y in T: im.paste(Image.open(f'wc/{z}_{x}_{y}.jpg').convert('RGB'),((x-x0)*256,(y-y0)*256))
-    im=feather(im,z,x0,y0,x1,y1,256);cut(im,'wash',z,x0,y0,256,70)
-    if z==10: im.save('wash10.png')
-    if z==10: print('z10',x0,y0,x1,y1)
