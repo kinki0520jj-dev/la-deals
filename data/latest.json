@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T00:03-08:00",
+ "at": "2026-12-20T00:04-08:00",
  "status": {
   "broad": {
    "status": "ok",
@@ -65,7 +65,10 @@
   "simon": {
    "status": "ok",
    "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "ok_on": "2026-12-20",
+   "via": "博物馆联盟日历",
+   "via_u": "https://socalmuseums.net/free-days/",
+   "err": "读不到：HTTP Error 403: Forbidden"
   },
   "uscpam": {
    "status": "ok",
