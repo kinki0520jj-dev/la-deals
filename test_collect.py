@@ -64,6 +64,22 @@ class Build(unittest.TestCase):
         self.assertEqual(run("<p>Admission $25</p>", good, ok)["status"], "pending")
     def test_every_item_has_a_check(self):
         for it in CFG["places"] + CFG["passes"]: self.assertTrue(it["must"] or it.get("closed"), it["id"])
+class Version(unittest.TestCase):
+    def test_page_and_version_file_match_and_follow_the_content(self):
+        import json, pathlib
+        from unittest import mock
+        data = json.loads((c.DATA / "latest.json").read_text("utf8"))
+        def made(d):
+            out = {}
+            with mock.patch.object(c, "save", lambda p, t: out.__setitem__(pathlib.Path(p).name, t)): c.render(CFG, d)
+            self.assertIn(f"const VER='{out['version.txt']}'", out["index.html"])
+            self.assertNotIn("__V__", out["index.html"])
+            return out["version.txt"]
+        self.assertRegex(made(data), r"^[0-9a-f]{12}$")
+        self.assertEqual(made(data), made(data))
+        self.assertNotEqual(made(data), made({**data, "at": "2026-01-01T00:00-08:00"}))
+
+
 class MapFiles(unittest.TestCase):
     def test_every_place_has_an_icon(self):
         import json, pathlib

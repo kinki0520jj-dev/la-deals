@@ -1,4 +1,5 @@
 index.html
+version.txt
 data/log.txt
 data/*.tmp
 __pycache__/

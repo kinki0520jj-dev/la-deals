@@ -2,7 +2,7 @@
 规则：守 robots.txt；被网站拒绝就停，不换身份、不重试；活动只存标题、日期、链接，不抄正文。
 用法：python collect.py            正常运行
       python collect.py --rebuild  不联网，用上次数据重新生成网页"""
-import concurrent.futures as cf, datetime as dt, email.utils, html, json, os, re, subprocess, sys
+import concurrent.futures as cf, datetime as dt, email.utils, hashlib, html, json, os, re, subprocess, sys
 import urllib.error, urllib.parse, urllib.request, urllib.robotparser
 from pathlib import Path
 
@@ -253,7 +253,9 @@ def render(cfg, data):
     blob = json.dumps({"places": strip(cfg["places"]), "passes": strip(cfg["passes"]), "combos": cfg["combos"], **data},
                       ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     page = (HERE / "template.html").read_text("utf8").replace("__Z__", zips).replace("__ICONS__", (HERE / "art.svg").read_text("utf8")).replace("__DATA__", blob)
-    save(HERE / "index.html", page)
+    ver = hashlib.sha256(page.encode("utf8")).hexdigest()[:12]
+    save(HERE / "index.html", page.replace("__V__", ver))
+    save(HERE / "version.txt", ver)      # an open or cached page compares itself with this and reloads when it is old
 
 
 def main():

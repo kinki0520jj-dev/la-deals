@@ -240,5 +240,17 @@ $('pass').innerHTML=D.passes.map(({id,n:a,t:b,u,remind})=>{const z=ST(id),c=remi
 const age=(Date.now()-new Date(D.at))/864e5,pen=[...D.places,...D.passes].filter(p=>ST(p.id).status=='pending').length;
 $('fresh').textContent=`${md(D.at)} ${D.at.slice(11,16)} 自动核对${pen?`，${pen} 条待确认`:''}${age>3?'。数据已超过 3 天没更新，出发前请看官网':''}`;
 draw();tiles();leads();street();const ro=new ResizeObserver(()=>{tiles();place(true);pins()});ro.observe($('gl'));
+// phones keep old copies of this page: compare with version.txt on opening and on coming back, and load the new page once
+const VER='__V__';let asked=0;
+async function fresh(){
+ if(Date.now()-asked<6e4||/^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName))return;asked=Date.now();
+ try{
+  const r=await fetch('version.txt?'+asked,{cache:'no-store'}),v=r.ok?(await r.text()).trim():'';
+  if(!/^[0-9a-f]{12}$/.test(v)||v==VER||sessionStorage.getItem('tried')==v)return;
+  sessionStorage.setItem('tried',v); // once per version, so a slow server cannot cause endless reloading
+  await fetch(location.href,{cache:'reload'});location.reload();
+ }catch{} // offline: keep showing this copy
+}
+fresh();document.addEventListener('visibilitychange',()=>document.hidden||fresh());addEventListener('pageshow',e=>e.persisted&&fresh());
 window.__t={P,open,hit};
 }</script></body></html>
