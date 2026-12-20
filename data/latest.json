@@ -1,131 +1,105 @@
 {
- "at": "2026-12-19T23:58-08:00",
+ "at": "2026-12-20T00:03-08:00",
  "status": {
   "broad": {
    "status": "ok",
-   "seen_on": "2026-12-19",
-   "ok_on": "2026-12-19"
+   "seen_on": "2026-12-20",
+   "ok_on": "2026-12-20"
   },
   "hammer": {
    "status": "ok",
-   "seen_on": "2026-12-19",
-   "ok_on": "2026-12-19"
+   "seen_on": "2026-12-20",
+   "ok_on": "2026-12-20"
   },
   "gettyc": {
    "status": "ok",
-   "seen_on": "2026-12-19",
-   "ok_on": "2026-12-19"
+   "seen_on": "2026-12-20",
+   "ok_on": "2026-12-20"
   },
   "gettyv": {
    "status": "ok",
-   "seen_on": "2026-12-19",
-   "ok_on": "2026-12-19"
+   "seen_on": "2026-12-20",
+   "ok_on": "2026-12-20"
   },
   "griffith": {
    "status": "ok",
-   "seen_on": "2026-12-19",
-   "ok_on": "2026-12-19"
+   "seen_on": "2026-12-20",
+   "ok_on": "2026-12-20"
   },
   "lacma": {
    "status": "ok",
-   "seen_on": "2026-12-19",
-   "ok_on": "2026-12-19"
+   "seen_on": "2026-12-20",
+   "ok_on": "2026-12-20"
   },
   "labrea": {
    "status": "closed",
    "why": "官网写明暂时关闭",
-   "seen_on": "2026-12-19",
+   "seen_on": "2026-12-20",
    "ok_on": null
   },
   "nhm": {
    "status": "ok",
-   "seen_on": "2026-12-19",
-   "ok_on": "2026-12-19"
+   "seen_on": "2026-12-20",
+   "ok_on": "2026-12-20"
   },
   "skirball": {
    "status": "ok",
-   "seen_on": "2026-12-19",
-   "ok_on": "2026-12-19"
+   "seen_on": "2026-12-20",
+   "ok_on": "2026-12-20"
   },
   "molaa": {
    "status": "ok",
-   "seen_on": "2026-12-19",
-   "ok_on": "2026-12-19"
+   "seen_on": "2026-12-20",
+   "ok_on": "2026-12-20"
   },
   "huntington": {
    "status": "ok",
-   "seen_on": "2026-12-19",
-   "ok_on": "2026-12-19"
+   "seen_on": "2026-12-20",
+   "ok_on": "2026-12-20"
   },
   "descanso": {
    "status": "ok",
-   "seen_on": "2026-12-19",
-   "ok_on": "2026-12-19"
+   "seen_on": "2026-12-20",
+   "ok_on": "2026-12-20"
   },
   "simon": {
    "status": "ok",
-   "seen_on": "2026-12-19",
-   "ok_on": "2026-12-19"
+   "seen_on": "2026-12-20",
+   "ok_on": "2026-12-20"
   },
   "uscpam": {
-   "status": "pending",
-   "why": "官网上找不到原来的免费或价格说明",
-   "seen_on": "2026-12-19",
-   "ok_on": "2026-12-19",
-   "gone": [
-    "Every Second Sunday Free",
-    "11AM . 5PM",
-    "Free parking is available"
-   ]
+   "status": "ok",
+   "seen_on": "2026-12-20",
+   "ok_on": "2026-12-20"
   },
   "smhm": {
    "status": "ok",
-   "seen_on": "2026-12-19",
-   "ok_on": "2026-12-19"
+   "seen_on": "2026-12-20",
+   "ok_on": "2026-12-20"
   },
   "library": {
    "status": "ok",
-   "seen_on": "2026-12-19",
-   "ok_on": "2026-12-19"
+   "seen_on": "2026-12-20",
+   "ok_on": "2026-12-20"
   },
   "metro": {
    "status": "ok",
-   "seen_on": "2026-12-19",
-   "ok_on": "2026-12-19"
+   "seen_on": "2026-12-20",
+   "ok_on": "2026-12-20"
   },
   "bofa": {
    "status": "ok",
-   "seen_on": "2026-12-19",
-   "ok_on": "2026-12-19"
+   "seen_on": "2026-12-20",
+   "ok_on": "2026-12-20"
   },
   "m4a": {
    "status": "ok",
-   "seen_on": "2026-12-19",
-   "ok_on": "2026-12-19"
+   "seen_on": "2026-12-20",
+   "ok_on": "2026-12-20"
   }
  },
  "feeds": {
   "events": [
-   {
-    "n": "Bollman House Winter Wonderland",
-    "days": [
-     "2026-12-19"
-    ],
-    "h": "6:30 to 8 p.m.",
-    "u": "https://www.instagram.com/p/Dgm4JxPyhHn/",
-    "via": "https://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-18-2026-to-12-20-2026/",
-    "rsvp": false
-   },
-   {
-    "n": "Saturday Morning Cartoons at LACMA",
-    "days": [
-     "2026-12-19"
-    ],
-    "h": "10 to 11 a.m.",
-    "u": "https://www.lacma.org/event/saturday-morning-cartoons-jetsons/2026-12-19",
-    "via": "https://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-18-2026-to-12-20-2026/",
-    "rsvp": true
-   },
    {
     "n": "A Eulogy For Jane Doe: A Public Ceremony of Remembrance",
     "days": [
@@ -238,10 +212,16 @@
    }
   ]
  },
- "feed_errors": {
-  "metro": "返回的不是订阅内容"
- },
+ "feed_errors": {},
  "changes": [
+  {
+   "on": "2026-12-20",
+   "id": "uscpam",
+   "n": "USC 亚太博物馆",
+   "from": "pending",
+   "to": "ok",
+   "why": "核对通过"
+  },
   {
    "on": "2026-12-19",
    "id": "uscpam",
