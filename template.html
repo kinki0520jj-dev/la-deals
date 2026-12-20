@@ -95,7 +95,7 @@ const key=d=>String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padS
 const hit=(r,d)=>{const day=d.getDate(),w=d.getDay();if(!r.d.includes(w))return false;if(r.n)return Math.ceil(day/7)==r.n;if(r.ffw){const sat=w==6?day:day-1;return sat>=1&&sat<=7}return true};
 const open=(p,d)=>{if(ST(p.id).status!='ok')return[];if(p.x&&p.x[key(d)]===null||SKIP[p.skip]?.(d))return[];return p.r.filter(r=>hit(r,d)).map(r=>{let h=r.h;const e=p.x?.[key(d)];if(e&&h){const a=h.split('-'),b=e.split('-');if(a[0]>=b[1])return null;h=(a[0]>b[0]?a[0]:b[0])+'-'+(a[1]<b[1]?a[1]:b[1])}return{...r,h}}).filter(Boolean)};
 const day0=new Date();day0.setHours(0,0,0,0);const plus=n=>{const d=new Date(day0);d.setDate(d.getDate()+n);return d};
-const st={i:0,f:'free',sel:null,card:null,city:false,look:['ink','wash'].includes(store.get('look'))?store.get('look'):'ink',zip:store.get('zip',''),fav:store.get('fav',[]),me:store.get('me',[]),leads:store.get('leads',[])};
+const st={i:0,f:'free',sel:null,card:null,city:false,look:['ink','wash'].includes(store.get('look'))?store.get('look'):'wash',zip:store.get('zip',''),fav:store.get('fav',[]),me:store.get('me',[]),leads:store.get('leads',[])};
 const home=()=>Z.find(z=>z[0]==st.zip);
 const ok=r=>!r.who||(r.who=='county'?(home()?home()[3]=='L':null):st.me.includes(r.who));
 const usable=(p,d)=>open(p,d).filter(r=>ok(r)!==false);
@@ -198,7 +198,7 @@ function card(){
  const r=st.card&&now.find(r=>r.p.id==st.card),c=$('card');c.hidden=!r;if(!r)return;
  c.innerHTML=`${ic(r.p.id,72)}<div><h3>${esc(r.p.n)}</h3><p>${esc(r.line)}</p></div><button class="x" data-x="1" aria-label="关闭">×</button><div class="act" style="grid-column:1/-1"><button data-p="${r.p.id}">看详情</button><a class="btn" target="_blank" rel="noopener" href="${esc(nav(r.p))}">导航</a></div>`;
 }
-const LOOKS={ink:'线描',wash:'水彩'};
+const LOOKS={wash:'水彩',ink:'线描'};
 function swap(k){if(k==st.look)return;st.look=k;store.set('look',k);look();draw()}
 function look(){
  $('look').innerHTML=Object.entries(LOOKS).map(([k,t])=>`<button data-l="${k}" aria-pressed="${st.look==k}">${t}</button>`).join('');
