@@ -252,7 +252,7 @@ def render(cfg, data):
     strip = lambda L: [{k: v for k, v in i.items() if k not in ("must", "closed", "alt")} for i in L]
     blob = json.dumps({"places": strip(cfg["places"]), "passes": strip(cfg["passes"]), "combos": cfg["combos"], **data},
                       ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-    page = (HERE / "template.html").read_text("utf8").replace("__Z__", zips).replace("__DATA__", blob)
+    page = (HERE / "template.html").read_text("utf8").replace("__Z__", zips).replace("__ICONS__", (HERE / "icons.svg").read_text("utf8")).replace("__DATA__", blob)
     save(HERE / "index.html", page)
 
 

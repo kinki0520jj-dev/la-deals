@@ -9,3 +9,9 @@
 `places.json` 是场馆规则，`collect.py` 负责收集，`template.html` 是页面。测试：`python -m unittest test_collect`
 
 邮编坐标来自 GeoNames（CC BY 4.0）。信息仅供参考，出发前请以官网为准。
+
+## Map drawings
+
+- `icons.py` draws the place icons; run it after editing, it writes `icons.svg`. A new place in `places.json` needs an icon with the same id.
+- `map/ink` is drawn from OpenStreetMap data (ODbL). `map/wash` is a cut-out of Stamen Design's Watercolor tiles (CC BY 3.0, data by OpenStreetMap).
+- To redraw them: `cd tools && mkdir mvt && python dl.py && python render.py ../map` (needs Pillow).

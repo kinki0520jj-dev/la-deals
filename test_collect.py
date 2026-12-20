@@ -64,4 +64,21 @@ class Build(unittest.TestCase):
         self.assertEqual(run("<p>Admission $25</p>", good, ok)["status"], "pending")
     def test_every_item_has_a_check(self):
         for it in CFG["places"] + CFG["passes"]: self.assertTrue(it["must"] or it.get("closed"), it["id"])
+class MapFiles(unittest.TestCase):
+    def test_every_place_has_an_icon(self):
+        import json, pathlib
+        here = pathlib.Path(__file__).parent
+        svg = (here / "icons.svg").read_text("utf8")
+        places = json.loads((here / "places.json").read_text("utf8"))["places"]
+        self.assertGreater(len(places), 10)
+        self.assertEqual([p["id"] for p in places if f'id="i-{p["id"]}"' not in svg], [])
+
+    def test_base_maps_are_complete(self):
+        import pathlib
+        m = pathlib.Path(__file__).parent / "map"
+        for look, z, xs, ys in (("ink", 10, range(173, 178), range(407, 411)), ("ink", 11, range(346, 356), range(815, 821)),
+                                ("wash", 10, range(173, 178), range(407, 411)), ("wash", 11, range(346, 356), range(815, 821))):
+            self.assertEqual([(look, z, x, y) for x in xs for y in ys if not (m / look / str(z) / str(x) / f"{y}.webp").exists()], [])
+
+
 if __name__ == "__main__": unittest.main()
