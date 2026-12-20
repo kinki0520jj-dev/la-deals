@@ -1,0 +1,5 @@
+index.html
+data/log.txt
+data/*.tmp
+__pycache__/
+site/
