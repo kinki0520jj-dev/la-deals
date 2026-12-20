@@ -216,7 +216,13 @@ def build(cfg, pages, prev, now):
     status = {}
     for it in cfg["places"] + cfg["passes"]:
         old = ps.get(it["id"], {})
-        new = check(it, pages.get(it["u"], (None, "没有读取")), old, today)
+        page = pages.get(it["u"], (None, "没有读取"))
+        new = check(it, page, old, today)
+        alt = it.get("alt")
+        if alt and page[0] is None and old.get("status") in (None, "ok"):   # 官网读不到才用备用来源；不推翻官网发现的变化
+            second = check(alt, pages.get(alt["u"], (None, "没有读取")), {}, today)
+            if second["status"] == "ok":
+                new = {**second, "via": alt["src"], "via_u": alt["u"], "err": page[1]}
         status[it["id"]] = new
         if old and old.get("status") != new["status"]:
             log.insert(0, {"on": today, "id": it["id"], "n": it["n"], "from": old["status"], "to": new["status"], "why": new.get("why", "核对通过")})
@@ -243,7 +249,7 @@ def save(path, text):
 
 def render(cfg, data):
     zips = (HERE / "zips.json").read_text("utf8")
-    strip = lambda L: [{k: v for k, v in i.items() if k not in ("must", "closed")} for i in L]
+    strip = lambda L: [{k: v for k, v in i.items() if k not in ("must", "closed", "alt")} for i in L]
     blob = json.dumps({"places": strip(cfg["places"]), "passes": strip(cfg["passes"]), "combos": cfg["combos"], **data},
                       ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     page = (HERE / "template.html").read_text("utf8").replace("__Z__", zips).replace("__DATA__", blob)
@@ -259,7 +265,8 @@ def main():
     if "--rebuild" in sys.argv:
         return render(cfg, prev)
     now = to_la(dt.datetime.now(dt.timezone.utc))
-    urls = [i["u"] for i in cfg["places"] + cfg["passes"]] + list(FEEDS.values())
+    every = cfg["places"] + cfg["passes"]
+    urls = [i["u"] for i in every] + [i["alt"]["u"] for i in every if i.get("alt")] + list(FEEDS.values())
     pages = fetch_all(urls)
     bad = {u: e for u, (b, e) in pages.items() if b is None}
     line = f"{now:%Y-%m-%d %H:%M} 读到 {len(pages) - len(bad)}/{len(pages)}"

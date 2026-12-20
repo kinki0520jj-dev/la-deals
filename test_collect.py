@@ -51,6 +51,17 @@ class Build(unittest.TestCase):
         r = c.build(CFG, {CFG["places"][0]["u"]: ("<p>$25</p>", ""), c.FEEDS["contests"]: ("<html>blocked</html>", "")}, copy.deepcopy(old), now)
         self.assertEqual(r["feeds"]["contests"], [{"n": "a"}]); self.assertEqual(r["feeds"]["events"], [{"n": "e", "days": [T]}])
         self.assertEqual((r["changes"][0]["id"], r["changes"][0]["to"]), ("broad", "pending"))
+    def test_backup_source(self):
+        s = next(i for i in CFG["places"] if i["id"] == "simon"); now = dt.datetime(2026, 12, 19, 8)
+        good = "Norton Simon Museum Students, Mon First Friday of the month from 4\u20137 pm"
+        def run(main, backup, was):
+            pg = {s["u"]: (main, "403" if main is None else ""), s["alt"]["u"]: (backup, "")}
+            return c.build(CFG, pg, {"status": {"simon": was}}, now)["status"]["simon"]
+        ok = {"status": "ok", "seen_on": "2026-12-01", "ok_on": "2026-12-01"}
+        r = run(None, good, ok); self.assertEqual((r["status"], r["via"], r["ok_on"]), ("ok", "博物馆联盟日历", T))
+        self.assertEqual(run(None, "Norton Simon Museum $20", ok)["status"], "pending")     # 备用也找不到，且官网超过 14 天没读到
+        self.assertEqual(run(None, good, {"status": "pending", "why": "x"})["status"], "pending")
+        self.assertEqual(run("<p>Admission $25</p>", good, ok)["status"], "pending")
     def test_every_item_has_a_check(self):
         for it in CFG["places"] + CFG["passes"]: self.assertTrue(it["must"] or it.get("closed"), it["id"])
 if __name__ == "__main__": unittest.main()
