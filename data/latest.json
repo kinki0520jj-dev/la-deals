@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T07:14-08:00",
+ "at": "2026-12-20T09:23-08:00",
  "status": {
   "broad": {
    "status": "ok",
@@ -185,13 +185,13 @@
   ],
   "chains1": [
    {
-    "n": "12 Days of Denny’s Deals (Dec. 12-23)",
-    "u": "https://www.hunt4freebies.com/12-days-of-dennys-deals/",
-    "pub": "2026-12-19"
+    "n": "Burger King Winter Whopper-land: 7 Days of Deals (Today – Free Cheeseburger with $5+ Purchase)",
+    "u": "https://www.hunt4freebies.com/burger-king-winter-whopper-land/",
+    "pub": "2026-12-20"
    },
    {
-    "n": "Burger King Winter Whopper-land: 7 Days of Deals (Today – 12-Piece Chicken Fries for $3)",
-    "u": "https://www.hunt4freebies.com/burger-king-winter-whopper-land/",
+    "n": "12 Days of Denny’s Deals (Dec. 12-23)",
+    "u": "https://www.hunt4freebies.com/12-days-of-dennys-deals/",
     "pub": "2026-12-19"
    },
    {
@@ -205,13 +205,7 @@
     "pub": "2026-12-18"
    }
   ],
-  "chains2": [
-   {
-    "n": "RUN! FREE Lowe’s Mini Cooler Cups Today (First 120 Members)",
-    "u": "https://hip2save.com/deals/lowes-freebies/",
-    "pub": "2026-12-19"
-   }
-  ],
+  "chains2": [],
   "chains3": [
    {
     "n": "LEGO Store: FREE Mini Ferrari Event (January 24)",
