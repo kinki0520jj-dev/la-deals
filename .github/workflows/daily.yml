@@ -31,6 +31,12 @@ jobs:
           git add data/latest.json
           git diff --cached --quiet || { git commit -m "Daily data"; git pull --rebase; git push; }
           mkdir -p site && cp -r index.html map site/
+      - uses: actions/checkout@v7
+        with:
+          ref: pixel-map
+          path: pixel
+          persist-credentials: false
+      - run: mv pixel/pix site/map/pix
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
