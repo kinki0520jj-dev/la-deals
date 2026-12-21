@@ -1,119 +1,108 @@
 {
- "at": "2026-12-20T09:34-08:00",
+ "at": "2026-12-21T07:19-08:00",
  "status": {
   "broad": {
    "status": "ok",
-   "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "seen_on": "2026-12-21",
+   "ok_on": "2026-12-21"
   },
   "hammer": {
    "status": "ok",
-   "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "seen_on": "2026-12-21",
+   "ok_on": "2026-12-21"
   },
   "gettyc": {
    "status": "ok",
-   "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "seen_on": "2026-12-21",
+   "ok_on": "2026-12-21"
   },
   "gettyv": {
    "status": "ok",
-   "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "seen_on": "2026-12-21",
+   "ok_on": "2026-12-21"
   },
   "griffith": {
    "status": "ok",
-   "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "seen_on": "2026-12-21",
+   "ok_on": "2026-12-21"
   },
   "lacma": {
    "status": "ok",
-   "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "seen_on": "2026-12-21",
+   "ok_on": "2026-12-21"
   },
   "labrea": {
    "status": "closed",
    "why": "官网写明暂时关闭",
-   "seen_on": "2026-12-20",
+   "seen_on": "2026-12-21",
    "ok_on": null
   },
   "nhm": {
    "status": "ok",
-   "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "seen_on": "2026-12-21",
+   "ok_on": "2026-12-21"
   },
   "skirball": {
    "status": "ok",
-   "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "seen_on": "2026-12-21",
+   "ok_on": "2026-12-21"
   },
   "molaa": {
    "status": "ok",
-   "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "seen_on": "2026-12-21",
+   "ok_on": "2026-12-21"
   },
   "huntington": {
    "status": "ok",
-   "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "seen_on": "2026-12-21",
+   "ok_on": "2026-12-21"
   },
   "descanso": {
    "status": "ok",
-   "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "seen_on": "2026-12-21",
+   "ok_on": "2026-12-21"
   },
   "simon": {
    "status": "ok",
-   "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20",
+   "seen_on": "2026-12-21",
+   "ok_on": "2026-12-21",
    "via": "博物馆联盟日历",
    "via_u": "https://socalmuseums.net/free-days/",
    "err": "读不到：HTTP Error 403: Forbidden"
   },
   "uscpam": {
    "status": "ok",
-   "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "seen_on": "2026-12-21",
+   "ok_on": "2026-12-21"
   },
   "smhm": {
    "status": "ok",
-   "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "seen_on": "2026-12-21",
+   "ok_on": "2026-12-21"
   },
   "library": {
    "status": "ok",
-   "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "seen_on": "2026-12-21",
+   "ok_on": "2026-12-21"
   },
   "metro": {
    "status": "ok",
-   "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "seen_on": "2026-12-21",
+   "ok_on": "2026-12-21"
   },
   "bofa": {
    "status": "ok",
-   "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "seen_on": "2026-12-21",
+   "ok_on": "2026-12-21"
   },
   "m4a": {
    "status": "ok",
-   "seen_on": "2026-12-20",
-   "ok_on": "2026-12-20"
+   "seen_on": "2026-12-21",
+   "ok_on": "2026-12-21"
   }
  },
  "feeds": {
-  "events": [
-   {
-    "n": "A Eulogy For Jane Doe: A Public Ceremony of Remembrance",
-    "days": [
-     "2026-12-20"
-    ],
-    "h": "5 to 6:30 p.m.",
-    "u": "https://eulogyforjanedoe.com/",
-    "via": "https://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-18-2026-to-12-20-2026/",
-    "rsvp": true
-   }
-  ],
+  "events": [],
   "contests": [
    {
     "n": "You could win season passes to Magic Mountain and more",
@@ -169,11 +158,6 @@
     "n": "You could win tickets to see U2 live in concert at SoFi Stadium",
     "u": "https://ktla.com/contests/you-could-win-tickets-to-see-u2-live-in-concert-at-sofi-stadium/",
     "pub": "2026-12-11"
-   },
-   {
-    "n": "You could win tickets to \"Love Actually Live in Concert\" at the Peacock Theater",
-    "u": "https://ktla.com/contests/you-could-win-tickets-to-love-actually-live-in-concert-at-the-peacock-theater/",
-    "pub": "2026-12-10"
    }
   ],
   "metro": [
@@ -185,27 +169,43 @@
   ],
   "chains1": [
    {
-    "n": "Burger King Winter Whopper-land: 7 Days of Deals (Today – Free Cheeseburger with $5+ Purchase)",
-    "u": "https://www.hunt4freebies.com/burger-king-winter-whopper-land/",
+    "n": "FREE Classic Donut with Any Beverage Purchase at Dunkin’ on December 21st",
+    "u": "https://www.hunt4freebies.com/free-classic-donut-dunkin-december-21/",
+    "pub": "2026-12-20"
+   },
+   {
+    "n": "FREE 6 Garlic Parmesan Twists When You Join Round Table Pizza Royal Rewards",
+    "u": "https://www.hunt4freebies.com/free-6-garlic-parmesan-twists-when-you-join-round-table-pizza-royal-rewards/",
+    "pub": "2026-12-20"
+   },
+   {
+    "n": "FREE Chicken Shack Sandwich or Lettuce Wrap at Shake Shack With $10 Purchase (Sundays Thru Dec. 27)",
+    "u": "https://www.hunt4freebies.com/free-shackburger-at-shake-shack/",
     "pub": "2026-12-20"
    },
    {
     "n": "12 Days of Denny’s Deals (Dec. 12-23)",
     "u": "https://www.hunt4freebies.com/12-days-of-dennys-deals/",
-    "pub": "2026-12-19"
+    "pub": "2026-12-20"
    },
    {
-    "n": "FREE Pet Photos with Santa at Petco (Saturday, Dec. 19)",
-    "u": "https://www.hunt4freebies.com/free-pet-photos-with-santa-at-petco/",
-    "pub": "2026-12-18"
-   },
-   {
-    "n": "FREE Mini Cooler Cup at Lowe’s on December 19 (First 120 Members In-Store)",
-    "u": "https://www.hunt4freebies.com/free-mini-cooler-cups-at-lowes-on-august-22nd/",
-    "pub": "2026-12-18"
+    "n": "Burger King Winter Whopper-land: 7 Days of Deals (Today – Free Cheeseburger with $5+ Purchase)",
+    "u": "https://www.hunt4freebies.com/burger-king-winter-whopper-land/",
+    "pub": "2026-12-20"
    }
   ],
-  "chains2": [],
+  "chains2": [
+   {
+    "n": "Play the Starbucks for Life Game + Get 2 FREE Entries (No Purchase Needed!)",
+    "u": "https://hip2save.com/deals/starbucks-for-life/",
+    "pub": "2026-12-21"
+   },
+   {
+    "n": "Today Only: FREE Dunkin’ Donut w/ ANY Drink Purchase",
+    "u": "https://hip2save.com/deals/dunkin-free-donut/",
+    "pub": "2026-12-21"
+   }
+  ],
   "chains3": [
    {
     "n": "LEGO Store: FREE Mini Ferrari Event (January 24)",
