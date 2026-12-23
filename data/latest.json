@@ -1,123 +1,112 @@
 {
- "at": "2026-12-22T07:21-08:00",
+ "at": "2026-12-23T07:21-08:00",
  "status": {
   "broad": {
    "status": "ok",
-   "seen_on": "2026-12-22",
-   "ok_on": "2026-12-22"
+   "seen_on": "2026-12-23",
+   "ok_on": "2026-12-23"
   },
   "hammer": {
    "status": "ok",
-   "seen_on": "2026-12-22",
-   "ok_on": "2026-12-22"
+   "seen_on": "2026-12-23",
+   "ok_on": "2026-12-23"
   },
   "gettyc": {
    "status": "ok",
-   "seen_on": "2026-12-22",
-   "ok_on": "2026-12-22"
+   "seen_on": "2026-12-23",
+   "ok_on": "2026-12-23"
   },
   "gettyv": {
    "status": "ok",
-   "seen_on": "2026-12-22",
-   "ok_on": "2026-12-22"
+   "seen_on": "2026-12-23",
+   "ok_on": "2026-12-23"
   },
   "griffith": {
    "status": "ok",
-   "seen_on": "2026-12-22",
-   "ok_on": "2026-12-22"
+   "seen_on": "2026-12-23",
+   "ok_on": "2026-12-23"
   },
   "lacma": {
-   "status": "ok",
-   "seen_on": "2026-12-22",
-   "ok_on": "2026-12-22"
+   "status": "pending",
+   "why": "官网上找不到原来的免费或价格说明",
+   "seen_on": "2026-12-23",
+   "ok_on": "2026-12-22",
+   "gone": [
+    "Friday 11 AM-8 PM"
+   ]
   },
   "labrea": {
    "status": "closed",
    "why": "官网写明暂时关闭",
-   "seen_on": "2026-12-22",
+   "seen_on": "2026-12-23",
    "ok_on": null
   },
   "nhm": {
    "status": "ok",
-   "seen_on": "2026-12-22",
-   "ok_on": "2026-12-22"
+   "seen_on": "2026-12-23",
+   "ok_on": "2026-12-23"
   },
   "skirball": {
    "status": "ok",
-   "seen_on": "2026-12-22",
-   "ok_on": "2026-12-22"
+   "seen_on": "2026-12-23",
+   "ok_on": "2026-12-23"
   },
   "molaa": {
    "status": "ok",
-   "seen_on": "2026-12-22",
-   "ok_on": "2026-12-22"
+   "seen_on": "2026-12-23",
+   "ok_on": "2026-12-23"
   },
   "huntington": {
    "status": "ok",
-   "seen_on": "2026-12-22",
-   "ok_on": "2026-12-22"
+   "seen_on": "2026-12-23",
+   "ok_on": "2026-12-23"
   },
   "descanso": {
    "status": "ok",
-   "seen_on": "2026-12-21",
-   "ok_on": "2026-12-21",
-   "err": "读不到：<urlopen error timed out>"
+   "seen_on": "2026-12-23",
+   "ok_on": "2026-12-23"
   },
   "simon": {
    "status": "ok",
-   "seen_on": "2026-12-22",
-   "ok_on": "2026-12-22"
+   "seen_on": "2026-12-23",
+   "ok_on": "2026-12-23",
+   "via": "博物馆联盟日历",
+   "via_u": "https://socalmuseums.net/free-days/",
+   "err": "读不到：HTTP Error 403: Forbidden"
   },
   "uscpam": {
-   "status": "pending",
-   "why": "官网上找不到原来的免费或价格说明",
-   "seen_on": "2026-12-22",
-   "ok_on": "2026-12-21",
-   "gone": [
-    "Every Second Sunday Free",
-    "11AM . 5PM",
-    "Free parking is available"
-   ]
+   "status": "ok",
+   "seen_on": "2026-12-23",
+   "ok_on": "2026-12-23"
   },
   "smhm": {
    "status": "ok",
-   "seen_on": "2026-12-22",
-   "ok_on": "2026-12-22"
+   "seen_on": "2026-12-23",
+   "ok_on": "2026-12-23"
   },
   "library": {
    "status": "ok",
-   "seen_on": "2026-12-22",
-   "ok_on": "2026-12-22"
+   "seen_on": "2026-12-23",
+   "ok_on": "2026-12-23"
   },
   "metro": {
    "status": "ok",
-   "seen_on": "2026-12-22",
-   "ok_on": "2026-12-22"
+   "seen_on": "2026-12-23",
+   "ok_on": "2026-12-23"
   },
   "bofa": {
    "status": "ok",
-   "seen_on": "2026-12-22",
-   "ok_on": "2026-12-22"
+   "seen_on": "2026-12-23",
+   "ok_on": "2026-12-23"
   },
   "m4a": {
    "status": "ok",
-   "seen_on": "2026-12-22",
-   "ok_on": "2026-12-22"
+   "seen_on": "2026-12-23",
+   "ok_on": "2026-12-23"
   }
  },
  "feeds": {
-  "events": [
-   {
-    "n": "Sketch Party",
-    "days": [
-     "2026-12-22"
-    ],
-    "h": "7 to 11 p.m.",
-    "u": "https://bennyboybrewing.com/calendar/4sjfg3nk4x242mk-r4sd2-8w922-y384r-7meaj-jkdjd-59njk-mdtns-4khzf-bs9rs-bthch-ce5ke-xtehp-r7tws-adbwp-f4zcf-6nbpe-zg6ab-w3gml-wnalx",
-    "via": "https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-21-2026-to-12-25-2026/",
-    "rsvp": false
-   }
-  ],
+  "events": [],
   "contests": [
    {
     "n": "You could win season passes to Magic Mountain and more",
@@ -158,11 +147,6 @@
     "n": "You could win a stay at Terranea Resort for New Year's eve and more",
     "u": "https://ktla.com/contests/you-could-win-a-stay-at-terranea-resort-for-new-years-eve-and-more/",
     "pub": "2026-12-15"
-   },
-   {
-    "n": "You could win a $500 Big 5 gift card",
-    "u": "https://ktla.com/contests/you-could-win-a-500-big-5-gift-card/",
-    "pub": "2026-12-12"
    }
   ],
   "metro": [
@@ -174,59 +158,68 @@
   ],
   "chains1": [
    {
-    "n": "Krispy Kreme $9 Original Glazed Dozen Today After 5PM (Winter Solstice Deal)",
-    "u": "https://www.hunt4freebies.com/krispy-kreme-9-original-glazed-dozen-today-after-5pm-winter-solstice-deal/",
-    "pub": "2026-12-21"
-   },
-   {
     "n": "FREE $5 Bonus Rewards Voucher for Michaels Rewards Members (Thru Dec. 24)",
     "u": "https://www.hunt4freebies.com/free-5-bonus-rewards-voucher-for-michaels-rewards-members-thru-dec-24/",
-    "pub": "2026-12-21"
-   },
-   {
-    "n": "FREE Drink Customization at Starbucks Today Only for Rewards Members",
-    "u": "https://www.hunt4freebies.com/free-drink-customization-at-starbucks-today-only-for-rewards-members/",
-    "pub": "2026-12-21"
+    "pub": "2026-12-22"
    },
    {
     "n": "Taco Bell: $1 Nacho Fries for Rewards Members (December 22nd Only)",
     "u": "https://www.hunt4freebies.com/taco-bell-1-nacho-fries-for-rewards-members-december-22nd-only/",
-    "pub": "2026-12-21"
+    "pub": "2026-12-22"
    },
    {
-    "n": "Habit Burger: BOGO FREE Charburger (Thru Dec 22) Plus FREE Grilled Chicken Sandwich Next Week",
-    "u": "https://www.hunt4freebies.com/habit-burger-bogo-free-charburger-thru-dec-22-plus-free-grilled-chicken-sandwich-next-week/",
-    "pub": "2026-12-21"
-   },
-   {
-    "n": "FREE Classic Donut with Any Beverage Purchase at Dunkin’ on December 21st",
-    "u": "https://www.hunt4freebies.com/free-classic-donut-dunkin-december-21/",
-    "pub": "2026-12-21"
+    "n": "FREE Rudolph Doughnut at Krispy Kreme with Any Purchase",
+    "u": "https://www.hunt4freebies.com/free-rudolph-doughnut-at-krispy-kreme/",
+    "pub": "2026-12-22"
    },
    {
     "n": "12 Days of Denny’s Deals (Dec. 12-23)",
     "u": "https://www.hunt4freebies.com/12-days-of-dennys-deals/",
-    "pub": "2026-12-21"
+    "pub": "2026-12-22"
+   },
+   {
+    "n": "Burger King Winter Whopper-land: 7 Days of Deals (Today – Free Hamburger with $3+ Purchase)",
+    "u": "https://www.hunt4freebies.com/burger-king-winter-whopper-land/",
+    "pub": "2026-12-22"
    }
   ],
   "chains2": [
    {
-    "n": "Taco Bell Rewards Members: Score $1 Nacho Fries in the App (Drops TODAY at 5PM ET!)",
-    "u": "https://hip2save.com/deals/taco-bell-taco-tuesday/",
-    "pub": "2026-12-22"
+    "n": "RUN! 75% Off Home Depot Christmas Decor & FREE Delivery",
+    "u": "https://hip2save.com/deals/home-depot-christmas-decorations/",
+    "pub": "2026-12-23"
    },
    {
-    "n": "Starbucks Rewards Members Get FREE Drink Mods Every Monday!",
-    "u": "https://hip2save.com/deals/starbucks-rewards/",
-    "pub": "2026-12-21"
+    "n": "Hey, Dunkin’ Rewards Members! Check Your Account for a FREE Coffee w/ Purchase",
+    "u": "https://hip2save.com/deals/free-dunkin-coffee/",
+    "pub": "2026-12-23"
+   },
+   {
+    "n": "*WOW* Starbucks Cups & Tumblers from $15.99 Shipped for Prime Members",
+    "u": "https://hip2save.com/deals/woot-starbucks-tumblers/",
+    "pub": "2026-12-22"
    }
   ],
   "chains3": []
  },
- "feed_errors": {
-  "metro": "返回的不是订阅内容"
- },
+ "feed_errors": {},
  "changes": [
+  {
+   "on": "2026-12-23",
+   "id": "uscpam",
+   "n": "USC 亚太博物馆",
+   "from": "pending",
+   "to": "ok",
+   "why": "核对通过"
+  },
+  {
+   "on": "2026-12-23",
+   "id": "lacma",
+   "n": "LACMA 郡立美术馆",
+   "from": "ok",
+   "to": "pending",
+   "why": "官网上找不到原来的免费或价格说明"
+  },
   {
    "on": "2026-12-22",
    "id": "uscpam",
