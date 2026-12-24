@@ -1,35 +1,35 @@
 {
- "at": "2026-12-23T07:21-08:00",
+ "at": "2026-12-24T07:21-08:00",
  "status": {
   "broad": {
    "status": "ok",
-   "seen_on": "2026-12-23",
-   "ok_on": "2026-12-23"
+   "seen_on": "2026-12-24",
+   "ok_on": "2026-12-24"
   },
   "hammer": {
    "status": "ok",
-   "seen_on": "2026-12-23",
-   "ok_on": "2026-12-23"
+   "seen_on": "2026-12-24",
+   "ok_on": "2026-12-24"
   },
   "gettyc": {
    "status": "ok",
-   "seen_on": "2026-12-23",
-   "ok_on": "2026-12-23"
+   "seen_on": "2026-12-24",
+   "ok_on": "2026-12-24"
   },
   "gettyv": {
    "status": "ok",
-   "seen_on": "2026-12-23",
-   "ok_on": "2026-12-23"
+   "seen_on": "2026-12-24",
+   "ok_on": "2026-12-24"
   },
   "griffith": {
    "status": "ok",
-   "seen_on": "2026-12-23",
-   "ok_on": "2026-12-23"
+   "seen_on": "2026-12-24",
+   "ok_on": "2026-12-24"
   },
   "lacma": {
    "status": "pending",
    "why": "官网上找不到原来的免费或价格说明",
-   "seen_on": "2026-12-23",
+   "seen_on": "2026-12-24",
    "ok_on": "2026-12-22",
    "gone": [
     "Friday 11 AM-8 PM"
@@ -38,71 +38,71 @@
   "labrea": {
    "status": "closed",
    "why": "官网写明暂时关闭",
-   "seen_on": "2026-12-23",
+   "seen_on": "2026-12-24",
    "ok_on": null
   },
   "nhm": {
    "status": "ok",
-   "seen_on": "2026-12-23",
-   "ok_on": "2026-12-23"
+   "seen_on": "2026-12-24",
+   "ok_on": "2026-12-24"
   },
   "skirball": {
    "status": "ok",
-   "seen_on": "2026-12-23",
-   "ok_on": "2026-12-23"
+   "seen_on": "2026-12-24",
+   "ok_on": "2026-12-24"
   },
   "molaa": {
    "status": "ok",
-   "seen_on": "2026-12-23",
-   "ok_on": "2026-12-23"
+   "seen_on": "2026-12-24",
+   "ok_on": "2026-12-24"
   },
   "huntington": {
    "status": "ok",
-   "seen_on": "2026-12-23",
-   "ok_on": "2026-12-23"
+   "seen_on": "2026-12-24",
+   "ok_on": "2026-12-24"
   },
   "descanso": {
    "status": "ok",
-   "seen_on": "2026-12-23",
-   "ok_on": "2026-12-23"
+   "seen_on": "2026-12-24",
+   "ok_on": "2026-12-24"
   },
   "simon": {
    "status": "ok",
-   "seen_on": "2026-12-23",
-   "ok_on": "2026-12-23",
+   "seen_on": "2026-12-24",
+   "ok_on": "2026-12-24",
    "via": "博物馆联盟日历",
    "via_u": "https://socalmuseums.net/free-days/",
    "err": "读不到：HTTP Error 403: Forbidden"
   },
   "uscpam": {
    "status": "ok",
-   "seen_on": "2026-12-23",
-   "ok_on": "2026-12-23"
+   "seen_on": "2026-12-24",
+   "ok_on": "2026-12-24"
   },
   "smhm": {
    "status": "ok",
-   "seen_on": "2026-12-23",
-   "ok_on": "2026-12-23"
+   "seen_on": "2026-12-24",
+   "ok_on": "2026-12-24"
   },
   "library": {
    "status": "ok",
-   "seen_on": "2026-12-23",
-   "ok_on": "2026-12-23"
+   "seen_on": "2026-12-24",
+   "ok_on": "2026-12-24"
   },
   "metro": {
    "status": "ok",
-   "seen_on": "2026-12-23",
-   "ok_on": "2026-12-23"
+   "seen_on": "2026-12-24",
+   "ok_on": "2026-12-24"
   },
   "bofa": {
    "status": "ok",
-   "seen_on": "2026-12-23",
-   "ok_on": "2026-12-23"
+   "seen_on": "2026-12-24",
+   "ok_on": "2026-12-24"
   },
   "m4a": {
    "status": "ok",
-   "seen_on": "2026-12-23",
-   "ok_on": "2026-12-23"
+   "seen_on": "2026-12-24",
+   "ok_on": "2026-12-24"
   }
  },
  "feeds": {
@@ -158,46 +158,31 @@
   ],
   "chains1": [
    {
-    "n": "FREE $5 Bonus Rewards Voucher for Michaels Rewards Members (Thru Dec. 24)",
-    "u": "https://www.hunt4freebies.com/free-5-bonus-rewards-voucher-for-michaels-rewards-members-thru-dec-24/",
-    "pub": "2026-12-22"
+    "n": "BOGO FREE Boneless Wings at Buffalo Wild Wings on Thursdays (Includes Christmas Eve!)",
+    "u": "https://www.hunt4freebies.com/bogo-free-boneless-wings-buffalo-wild-wings-thursdays/",
+    "pub": "2026-12-23"
    },
    {
-    "n": "Taco Bell: $1 Nacho Fries for Rewards Members (December 22nd Only)",
-    "u": "https://www.hunt4freebies.com/taco-bell-1-nacho-fries-for-rewards-members-december-22nd-only/",
-    "pub": "2026-12-22"
-   },
-   {
-    "n": "FREE Rudolph Doughnut at Krispy Kreme with Any Purchase",
-    "u": "https://www.hunt4freebies.com/free-rudolph-doughnut-at-krispy-kreme/",
-    "pub": "2026-12-22"
+    "n": "Burger King Winter Whopper-land: 7 Days of Deals (Today – French Toast Sticks or Large Hash Brown for $2)",
+    "u": "https://www.hunt4freebies.com/burger-king-winter-whopper-land/",
+    "pub": "2026-12-23"
    },
    {
     "n": "12 Days of Denny’s Deals (Dec. 12-23)",
     "u": "https://www.hunt4freebies.com/12-days-of-dennys-deals/",
-    "pub": "2026-12-22"
+    "pub": "2026-12-23"
    },
    {
-    "n": "Burger King Winter Whopper-land: 7 Days of Deals (Today – Free Hamburger with $3+ Purchase)",
-    "u": "https://www.hunt4freebies.com/burger-king-winter-whopper-land/",
-    "pub": "2026-12-22"
+    "n": "Verizon Access: BOGO Large Classic Pizza at Little Caesars (Today Only)",
+    "u": "https://www.hunt4freebies.com/free-stuff-for-verizon-wireless-customers-at-3pm-daily/",
+    "pub": "2026-12-23"
    }
   ],
   "chains2": [
    {
-    "n": "RUN! 75% Off Home Depot Christmas Decor & FREE Delivery",
+    "n": "Today ONLY: Up to 60% Off Home Depot Christmas Decor & FREE Delivery",
     "u": "https://hip2save.com/deals/home-depot-christmas-decorations/",
-    "pub": "2026-12-23"
-   },
-   {
-    "n": "Hey, Dunkin’ Rewards Members! Check Your Account for a FREE Coffee w/ Purchase",
-    "u": "https://hip2save.com/deals/free-dunkin-coffee/",
-    "pub": "2026-12-23"
-   },
-   {
-    "n": "*WOW* Starbucks Cups & Tumblers from $15.99 Shipped for Prime Members",
-    "u": "https://hip2save.com/deals/woot-starbucks-tumblers/",
-    "pub": "2026-12-22"
+    "pub": "2026-12-24"
    }
   ],
   "chains3": []
