@@ -1,35 +1,35 @@
 {
- "at": "2026-12-24T07:21-08:00",
+ "at": "2026-12-25T07:15-08:00",
  "status": {
   "broad": {
    "status": "ok",
-   "seen_on": "2026-12-24",
-   "ok_on": "2026-12-24"
+   "seen_on": "2026-12-25",
+   "ok_on": "2026-12-25"
   },
   "hammer": {
    "status": "ok",
-   "seen_on": "2026-12-24",
-   "ok_on": "2026-12-24"
+   "seen_on": "2026-12-25",
+   "ok_on": "2026-12-25"
   },
   "gettyc": {
    "status": "ok",
-   "seen_on": "2026-12-24",
-   "ok_on": "2026-12-24"
+   "seen_on": "2026-12-25",
+   "ok_on": "2026-12-25"
   },
   "gettyv": {
    "status": "ok",
-   "seen_on": "2026-12-24",
-   "ok_on": "2026-12-24"
+   "seen_on": "2026-12-25",
+   "ok_on": "2026-12-25"
   },
   "griffith": {
    "status": "ok",
-   "seen_on": "2026-12-24",
-   "ok_on": "2026-12-24"
+   "seen_on": "2026-12-25",
+   "ok_on": "2026-12-25"
   },
   "lacma": {
    "status": "pending",
    "why": "官网上找不到原来的免费或价格说明",
-   "seen_on": "2026-12-24",
+   "seen_on": "2026-12-25",
    "ok_on": "2026-12-22",
    "gone": [
     "Friday 11 AM-8 PM"
@@ -38,75 +38,90 @@
   "labrea": {
    "status": "closed",
    "why": "官网写明暂时关闭",
-   "seen_on": "2026-12-24",
+   "seen_on": "2026-12-25",
    "ok_on": null
   },
   "nhm": {
    "status": "ok",
-   "seen_on": "2026-12-24",
-   "ok_on": "2026-12-24"
+   "seen_on": "2026-12-25",
+   "ok_on": "2026-12-25"
   },
   "skirball": {
    "status": "ok",
-   "seen_on": "2026-12-24",
-   "ok_on": "2026-12-24"
+   "seen_on": "2026-12-25",
+   "ok_on": "2026-12-25"
   },
   "molaa": {
    "status": "ok",
-   "seen_on": "2026-12-24",
-   "ok_on": "2026-12-24"
+   "seen_on": "2026-12-25",
+   "ok_on": "2026-12-25"
   },
   "huntington": {
    "status": "ok",
-   "seen_on": "2026-12-24",
-   "ok_on": "2026-12-24"
+   "seen_on": "2026-12-25",
+   "ok_on": "2026-12-25"
   },
   "descanso": {
    "status": "ok",
    "seen_on": "2026-12-24",
-   "ok_on": "2026-12-24"
+   "ok_on": "2026-12-24",
+   "err": "读不到：The read operation timed out"
   },
   "simon": {
    "status": "ok",
-   "seen_on": "2026-12-24",
-   "ok_on": "2026-12-24",
-   "via": "博物馆联盟日历",
-   "via_u": "https://socalmuseums.net/free-days/",
-   "err": "读不到：HTTP Error 403: Forbidden"
+   "seen_on": "2026-12-25",
+   "ok_on": "2026-12-25"
   },
   "uscpam": {
-   "status": "ok",
-   "seen_on": "2026-12-24",
-   "ok_on": "2026-12-24"
+   "status": "pending",
+   "why": "官网上找不到原来的免费或价格说明",
+   "seen_on": "2026-12-25",
+   "ok_on": "2026-12-24",
+   "gone": [
+    "Every Second Sunday Free",
+    "11AM . 5PM",
+    "Free parking is available"
+   ]
   },
   "smhm": {
    "status": "ok",
-   "seen_on": "2026-12-24",
-   "ok_on": "2026-12-24"
+   "seen_on": "2026-12-25",
+   "ok_on": "2026-12-25"
   },
   "library": {
    "status": "ok",
-   "seen_on": "2026-12-24",
-   "ok_on": "2026-12-24"
+   "seen_on": "2026-12-25",
+   "ok_on": "2026-12-25"
   },
   "metro": {
    "status": "ok",
-   "seen_on": "2026-12-24",
-   "ok_on": "2026-12-24"
+   "seen_on": "2026-12-25",
+   "ok_on": "2026-12-25"
   },
   "bofa": {
    "status": "ok",
-   "seen_on": "2026-12-24",
-   "ok_on": "2026-12-24"
+   "seen_on": "2026-12-25",
+   "ok_on": "2026-12-25"
   },
   "m4a": {
    "status": "ok",
-   "seen_on": "2026-12-24",
-   "ok_on": "2026-12-24"
+   "seen_on": "2026-12-25",
+   "ok_on": "2026-12-25"
   }
  },
  "feeds": {
-  "events": [],
+  "events": [
+   {
+    "n": "Salt Marsh Open House",
+    "days": [
+     "2026-12-27"
+    ],
+    "h": "1 to 3 p.m.",
+    "u": "https://cma.recreation.parks.lacity.gov/events/salt-marsh-open-house-25",
+    "via": "https://www.welikela.com/things-to-do-this-christmas-weekend-in-los-angeles-12-25-2026-to-12-27-2026/",
+    "rsvp": true
+   }
+  ],
   "contests": [
    {
     "n": "You could win season passes to Magic Mountain and more",
@@ -122,11 +137,6 @@
     "n": "You could win a stay in Solvang and much more",
     "u": "https://ktla.com/contests/you-could-win-a-stay-in-solvang-and-much-more/",
     "pub": "2026-12-19"
-   },
-   {
-    "n": "You could win tickets to see Rush at Sphere Las Vegas and more",
-    "u": "https://ktla.com/contests/you-could-win-tickets-to-see-rush-at-sphere-las-vegas-and-more/",
-    "pub": "2026-12-14"
    },
    {
     "n": "You could win tickets to a New Year's Eve event at Shade Manhattan Beach hotel",
@@ -158,29 +168,19 @@
   ],
   "chains1": [
    {
-    "n": "BOGO FREE Boneless Wings at Buffalo Wild Wings on Thursdays (Includes Christmas Eve!)",
-    "u": "https://www.hunt4freebies.com/bogo-free-boneless-wings-buffalo-wild-wings-thursdays/",
-    "pub": "2026-12-23"
+    "n": "FREE Small Drip Coffee or Tea at Peet’s Coffee (Today Only – Christmas Eve)",
+    "u": "https://www.hunt4freebies.com/free-small-drip-coffee-or-tea-peets-coffee-christmas-eve/",
+    "pub": "2026-12-24"
    },
    {
-    "n": "Burger King Winter Whopper-land: 7 Days of Deals (Today – French Toast Sticks or Large Hash Brown for $2)",
+    "n": "Burger King Winter Whopper-land: 7 Days of Deals (Today – Two Cookies for Just $1)",
     "u": "https://www.hunt4freebies.com/burger-king-winter-whopper-land/",
-    "pub": "2026-12-23"
-   },
-   {
-    "n": "12 Days of Denny’s Deals (Dec. 12-23)",
-    "u": "https://www.hunt4freebies.com/12-days-of-dennys-deals/",
-    "pub": "2026-12-23"
-   },
-   {
-    "n": "Verizon Access: BOGO Large Classic Pizza at Little Caesars (Today Only)",
-    "u": "https://www.hunt4freebies.com/free-stuff-for-verizon-wireless-customers-at-3pm-daily/",
-    "pub": "2026-12-23"
+    "pub": "2026-12-24"
    }
   ],
   "chains2": [
    {
-    "n": "Today ONLY: Up to 60% Off Home Depot Christmas Decor & FREE Delivery",
+    "n": "Today ONLY: Up to 60% Off Home Depot Christmas Decor + FREE Delivery",
     "u": "https://hip2save.com/deals/home-depot-christmas-decorations/",
     "pub": "2026-12-24"
    }
@@ -189,6 +189,14 @@
  },
  "feed_errors": {},
  "changes": [
+  {
+   "on": "2026-12-25",
+   "id": "uscpam",
+   "n": "USC 亚太博物馆",
+   "from": "ok",
+   "to": "pending",
+   "why": "官网上找不到原来的免费或价格说明"
+  },
   {
    "on": "2026-12-23",
    "id": "uscpam",
