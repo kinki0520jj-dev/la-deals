@@ -1,35 +1,35 @@
 {
- "at": "2026-12-28T07:18-08:00",
+ "at": "2026-12-29T07:22-08:00",
  "status": {
   "broad": {
    "status": "ok",
-   "seen_on": "2026-12-28",
-   "ok_on": "2026-12-28"
+   "seen_on": "2026-12-29",
+   "ok_on": "2026-12-29"
   },
   "hammer": {
    "status": "ok",
-   "seen_on": "2026-12-28",
-   "ok_on": "2026-12-28"
+   "seen_on": "2026-12-29",
+   "ok_on": "2026-12-29"
   },
   "gettyc": {
    "status": "ok",
-   "seen_on": "2026-12-28",
-   "ok_on": "2026-12-28"
+   "seen_on": "2026-12-29",
+   "ok_on": "2026-12-29"
   },
   "gettyv": {
    "status": "ok",
-   "seen_on": "2026-12-28",
-   "ok_on": "2026-12-28"
+   "seen_on": "2026-12-29",
+   "ok_on": "2026-12-29"
   },
   "griffith": {
    "status": "ok",
-   "seen_on": "2026-12-28",
-   "ok_on": "2026-12-28"
+   "seen_on": "2026-12-29",
+   "ok_on": "2026-12-29"
   },
   "lacma": {
    "status": "pending",
    "why": "官网上找不到原来的免费或价格说明",
-   "seen_on": "2026-12-28",
+   "seen_on": "2026-12-29",
    "ok_on": "2026-12-22",
    "gone": [
     "Friday 11 AM-8 PM"
@@ -38,71 +38,71 @@
   "labrea": {
    "status": "closed",
    "why": "官网写明暂时关闭",
-   "seen_on": "2026-12-28",
+   "seen_on": "2026-12-29",
    "ok_on": null
   },
   "nhm": {
    "status": "ok",
-   "seen_on": "2026-12-28",
-   "ok_on": "2026-12-28"
+   "seen_on": "2026-12-29",
+   "ok_on": "2026-12-29"
   },
   "skirball": {
    "status": "ok",
-   "seen_on": "2026-12-28",
-   "ok_on": "2026-12-28"
+   "seen_on": "2026-12-29",
+   "ok_on": "2026-12-29"
   },
   "molaa": {
    "status": "ok",
-   "seen_on": "2026-12-28",
-   "ok_on": "2026-12-28"
+   "seen_on": "2026-12-29",
+   "ok_on": "2026-12-29"
   },
   "huntington": {
    "status": "ok",
-   "seen_on": "2026-12-28",
-   "ok_on": "2026-12-28"
+   "seen_on": "2026-12-29",
+   "ok_on": "2026-12-29"
   },
   "descanso": {
    "status": "ok",
-   "seen_on": "2026-12-28",
-   "ok_on": "2026-12-28"
+   "seen_on": "2026-12-29",
+   "ok_on": "2026-12-29"
   },
   "simon": {
    "status": "ok",
-   "seen_on": "2026-12-28",
-   "ok_on": "2026-12-28",
+   "seen_on": "2026-12-29",
+   "ok_on": "2026-12-29",
    "via": "博物馆联盟日历",
    "via_u": "https://socalmuseums.net/free-days/",
    "err": "读不到：HTTP Error 403: Forbidden"
   },
   "uscpam": {
    "status": "ok",
-   "seen_on": "2026-12-28",
-   "ok_on": "2026-12-28"
+   "seen_on": "2026-12-29",
+   "ok_on": "2026-12-29"
   },
   "smhm": {
    "status": "ok",
-   "seen_on": "2026-12-28",
-   "ok_on": "2026-12-28"
+   "seen_on": "2026-12-29",
+   "ok_on": "2026-12-29"
   },
   "library": {
    "status": "ok",
-   "seen_on": "2026-12-28",
-   "ok_on": "2026-12-28"
+   "seen_on": "2026-12-29",
+   "ok_on": "2026-12-29"
   },
   "metro": {
    "status": "ok",
-   "seen_on": "2026-12-28",
-   "ok_on": "2026-12-28"
+   "seen_on": "2026-12-29",
+   "ok_on": "2026-12-29"
   },
   "bofa": {
    "status": "ok",
-   "seen_on": "2026-12-28",
-   "ok_on": "2026-12-28"
+   "seen_on": "2026-12-29",
+   "ok_on": "2026-12-29"
   },
   "m4a": {
    "status": "ok",
-   "seen_on": "2026-12-28",
-   "ok_on": "2026-12-28"
+   "seen_on": "2026-12-29",
+   "ok_on": "2026-12-29"
   }
  },
  "feeds": {
@@ -133,24 +133,40 @@
   ],
   "chains1": [
    {
-    "n": "BOGO FREE Single ShackBurger at Shake Shack",
-    "u": "https://www.hunt4freebies.com/bogo-free-single-shackburger-shake-shack/",
-    "pub": "2026-12-27"
+    "n": "FREE 3-Count MUNCHKINS at Dunkin’ in January",
+    "u": "https://www.hunt4freebies.com/free-3-count-munchkins-at-dunkin-in-january/",
+    "pub": "2026-12-28"
    }
   ],
   "chains2": [
    {
-    "n": "Krispy Kreme Debuts NEW Biscoff Cinnamon Roll + $20.27 Double Dozen Deal Coming Soon!",
-    "u": "https://hip2save.com/deals/krispy-kreme-coupon/",
-    "pub": "2026-12-28"
+    "n": "Build a FREE Winter Play Lodge at Lowe’s on 1/16 (Register Now!)",
+    "u": "https://hip2save.com/deals/lowes-kids-workshop/",
+    "pub": "2026-12-29"
    },
    {
-    "n": "Taco Bell Rewards Members: Score $1 Crunchwrap Supreme on 12/29!",
+    "n": "NEW Krispy Kreme Biscoff Cinnamon Roll (+ Double Dozen Deal Coming Soon!)",
+    "u": "https://hip2save.com/deals/krispy-kreme-coupon/",
+    "pub": "2026-12-29"
+   },
+   {
+    "n": "Home Depot’s FREE Kids Workshop Is This Saturday – Build a Mini Claw Machine!",
+    "u": "https://hip2save.com/deals/home-depot-kids-workshop/",
+    "pub": "2026-12-29"
+   },
+   {
+    "n": "It’s Taco Bell Tuesday! Grab A $1 Crunchwrap Supreme TODAY at 2PM PT In App",
     "u": "https://hip2save.com/deals/taco-bell-taco-tuesday/",
-    "pub": "2026-12-28"
+    "pub": "2026-12-29"
    }
   ],
-  "chains3": []
+  "chains3": [
+   {
+    "n": "Dunkin’: FREE 3-Count Munchkins (January 8-14)",
+    "u": "https://www.freebieshark.com/2026/12/dunkin-free-3-count-munchkins-january-8-14.html",
+    "pub": "2026-12-29"
+   }
+  ]
  },
  "feed_errors": {},
  "changes": [
