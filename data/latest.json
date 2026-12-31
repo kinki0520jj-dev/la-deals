@@ -1,61 +1,61 @@
 {
- "at": "2026-12-30T07:19-08:00",
+ "at": "2026-12-31T07:19-08:00",
  "status": {
   "broad": {
    "status": "ok",
-   "seen_on": "2026-12-30",
-   "ok_on": "2026-12-30"
+   "seen_on": "2026-12-31",
+   "ok_on": "2026-12-31"
   },
   "hammer": {
    "status": "ok",
-   "seen_on": "2026-12-30",
-   "ok_on": "2026-12-30"
+   "seen_on": "2026-12-31",
+   "ok_on": "2026-12-31"
   },
   "gettyc": {
    "status": "ok",
-   "seen_on": "2026-12-30",
-   "ok_on": "2026-12-30"
+   "seen_on": "2026-12-31",
+   "ok_on": "2026-12-31"
   },
   "gettyv": {
    "status": "ok",
-   "seen_on": "2026-12-30",
-   "ok_on": "2026-12-30"
+   "seen_on": "2026-12-31",
+   "ok_on": "2026-12-31"
   },
   "griffith": {
    "status": "ok",
-   "seen_on": "2026-12-30",
-   "ok_on": "2026-12-30"
+   "seen_on": "2026-12-31",
+   "ok_on": "2026-12-31"
   },
   "lacma": {
    "status": "ok",
-   "seen_on": "2026-12-30",
-   "ok_on": "2026-12-30"
+   "seen_on": "2026-12-31",
+   "ok_on": "2026-12-31"
   },
   "labrea": {
    "status": "closed",
    "why": "官网写明暂时关闭",
-   "seen_on": "2026-12-30",
+   "seen_on": "2026-12-31",
    "ok_on": null
   },
   "nhm": {
    "status": "ok",
-   "seen_on": "2026-12-30",
-   "ok_on": "2026-12-30"
+   "seen_on": "2026-12-31",
+   "ok_on": "2026-12-31"
   },
   "skirball": {
    "status": "ok",
-   "seen_on": "2026-12-30",
-   "ok_on": "2026-12-30"
+   "seen_on": "2026-12-31",
+   "ok_on": "2026-12-31"
   },
   "molaa": {
    "status": "ok",
-   "seen_on": "2026-12-30",
-   "ok_on": "2026-12-30"
+   "seen_on": "2026-12-31",
+   "ok_on": "2026-12-31"
   },
   "huntington": {
    "status": "ok",
-   "seen_on": "2026-12-30",
-   "ok_on": "2026-12-30"
+   "seen_on": "2026-12-31",
+   "ok_on": "2026-12-31"
   },
   "descanso": {
    "status": "ok",
@@ -73,44 +73,38 @@
   },
   "uscpam": {
    "status": "ok",
-   "seen_on": "2026-12-30",
-   "ok_on": "2026-12-30"
+   "seen_on": "2026-12-31",
+   "ok_on": "2026-12-31"
   },
   "smhm": {
    "status": "ok",
-   "seen_on": "2026-12-30",
-   "ok_on": "2026-12-30"
+   "seen_on": "2026-12-31",
+   "ok_on": "2026-12-31"
   },
   "library": {
    "status": "ok",
-   "seen_on": "2026-12-30",
-   "ok_on": "2026-12-30"
+   "seen_on": "2026-12-31",
+   "ok_on": "2026-12-31"
   },
   "metro": {
    "status": "ok",
-   "seen_on": "2026-12-30",
-   "ok_on": "2026-12-30"
+   "seen_on": "2026-12-31",
+   "ok_on": "2026-12-31"
   },
   "bofa": {
    "status": "ok",
-   "seen_on": "2026-12-30",
-   "ok_on": "2026-12-30"
+   "seen_on": "2026-12-31",
+   "ok_on": "2026-12-31"
   },
   "m4a": {
    "status": "ok",
-   "seen_on": "2026-12-30",
-   "ok_on": "2026-12-30"
+   "seen_on": "2026-12-31",
+   "ok_on": "2026-12-31"
   }
  },
  "feeds": {
   "events": [],
-  "contests": [
-   {
-    "n": "You could win a $1,000 Smart & Final gift card",
-    "u": "https://ktla.com/contests/you-could-win-a-1000-smart-final-gift-card-4/",
-    "pub": "2026-12-20"
-   }
-  ],
+  "contests": [],
   "metro": [
    {
     "n": "Ride Metro for free on Christmas Eve and New Year’s Eve",
@@ -122,41 +116,31 @@
    {
     "n": "Wendy’s: Jr. Bacon Cheeseburger for Just $0.01 with App Purchase (December 30)",
     "u": "https://www.hunt4freebies.com/wendys-jr-bacon-cheeseburger-for-just-0-01-with-app-purchase-december-30/",
-    "pub": "2026-12-29"
+    "pub": "2026-12-30"
    },
    {
     "n": "Taco Bell: $1 Crunchwrap Supreme for Rewards Members (December 29th Only)",
     "u": "https://www.hunt4freebies.com/taco-bell-1-crunchwrap-supreme-for-rewards-members-december-29th-only/",
     "pub": "2026-12-29"
-   },
-   {
-    "n": "FREE 10-Piece Wings at Wingstop with $15 Purchase",
-    "u": "https://www.hunt4freebies.com/free-10-piece-wings-at-wingstop-with-15-purchase/",
-    "pub": "2026-12-29"
-   },
-   {
-    "n": "FREE Stuff on T-Mobile Tuesdays! (FREE Movie Rental, FREE 3 PanCoins at IHOP & More)",
-    "u": "https://www.hunt4freebies.com/free-stuff-t-mobile-tuesdays/",
-    "pub": "2026-12-29"
    }
   ],
   "chains2": [
    {
-    "n": "TWO Krispy Kreme Dozens ONLY $20.27 Delivered",
-    "u": "https://hip2save.com/deals/krispy-kreme-coupon/",
-    "pub": "2026-12-30"
+    "n": "Starbucks FREE Protein Cold Foam January 1st–4th (Redeem Up to 50 Times!)",
+    "u": "https://hip2save.com/deals/starbucks-protein-cold-foam/",
+    "pub": "2026-12-31"
    },
    {
-    "n": "Dunkin’ Rewards Members Get FREE Munchkins on January 8th",
-    "u": "https://hip2save.com/deals/dunkin-rewards/",
-    "pub": "2026-12-29"
+    "n": "Enter to Win FREE Starbucks for a Year (Today Only!)",
+    "u": "https://hip2save.com/deals/starbucks-game/",
+    "pub": "2026-12-31"
    }
   ],
   "chains3": [
    {
-    "n": "Dunkin’: FREE 3-Count Munchkins (January 8-14)",
-    "u": "https://www.freebieshark.com/2026/12/dunkin-free-3-count-munchkins-january-8-14.html",
-    "pub": "2026-12-29"
+    "n": "LEGO Store: FREE Tropical Parrot Make & Take (January 10)",
+    "u": "https://www.freebieshark.com/2026/12/lego-store-free-tropical-parrot-make-take-january-10.html",
+    "pub": "2026-12-30"
    }
   ]
  },
