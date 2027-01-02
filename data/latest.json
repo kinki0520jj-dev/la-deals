@@ -1,61 +1,65 @@
 {
- "at": "2027-01-01T07:22-08:00",
+ "at": "2027-01-02T07:05-08:00",
  "status": {
   "broad": {
    "status": "ok",
-   "seen_on": "2027-01-01",
-   "ok_on": "2027-01-01"
+   "seen_on": "2027-01-02",
+   "ok_on": "2027-01-02"
   },
   "hammer": {
    "status": "ok",
-   "seen_on": "2027-01-01",
-   "ok_on": "2027-01-01"
+   "seen_on": "2027-01-02",
+   "ok_on": "2027-01-02"
   },
   "gettyc": {
    "status": "ok",
-   "seen_on": "2027-01-01",
-   "ok_on": "2027-01-01"
+   "seen_on": "2027-01-02",
+   "ok_on": "2027-01-02"
   },
   "gettyv": {
    "status": "ok",
-   "seen_on": "2027-01-01",
-   "ok_on": "2027-01-01"
+   "seen_on": "2027-01-02",
+   "ok_on": "2027-01-02"
   },
   "griffith": {
    "status": "ok",
-   "seen_on": "2027-01-01",
-   "ok_on": "2027-01-01"
+   "seen_on": "2027-01-02",
+   "ok_on": "2027-01-02"
   },
   "lacma": {
-   "status": "ok",
-   "seen_on": "2027-01-01",
-   "ok_on": "2027-01-01"
+   "status": "pending",
+   "why": "官网上找不到原来的免费或价格说明",
+   "seen_on": "2027-01-02",
+   "ok_on": "2027-01-01",
+   "gone": [
+    "Friday 11 AM-8 PM"
+   ]
   },
   "labrea": {
    "status": "closed",
    "why": "官网写明暂时关闭",
-   "seen_on": "2027-01-01",
+   "seen_on": "2027-01-02",
    "ok_on": null
   },
   "nhm": {
    "status": "ok",
-   "seen_on": "2027-01-01",
-   "ok_on": "2027-01-01"
+   "seen_on": "2027-01-02",
+   "ok_on": "2027-01-02"
   },
   "skirball": {
    "status": "ok",
-   "seen_on": "2027-01-01",
-   "ok_on": "2027-01-01"
+   "seen_on": "2027-01-02",
+   "ok_on": "2027-01-02"
   },
   "molaa": {
    "status": "ok",
-   "seen_on": "2027-01-01",
-   "ok_on": "2027-01-01"
+   "seen_on": "2027-01-02",
+   "ok_on": "2027-01-02"
   },
   "huntington": {
    "status": "ok",
-   "seen_on": "2027-01-01",
-   "ok_on": "2027-01-01"
+   "seen_on": "2027-01-02",
+   "ok_on": "2027-01-02"
   },
   "descanso": {
    "status": "ok",
@@ -73,33 +77,33 @@
   },
   "uscpam": {
    "status": "ok",
-   "seen_on": "2027-01-01",
-   "ok_on": "2027-01-01"
+   "seen_on": "2027-01-02",
+   "ok_on": "2027-01-02"
   },
   "smhm": {
    "status": "ok",
-   "seen_on": "2027-01-01",
-   "ok_on": "2027-01-01"
+   "seen_on": "2027-01-02",
+   "ok_on": "2027-01-02"
   },
   "library": {
    "status": "ok",
-   "seen_on": "2027-01-01",
-   "ok_on": "2027-01-01"
+   "seen_on": "2027-01-02",
+   "ok_on": "2027-01-02"
   },
   "metro": {
    "status": "ok",
-   "seen_on": "2027-01-01",
-   "ok_on": "2027-01-01"
+   "seen_on": "2027-01-02",
+   "ok_on": "2027-01-02"
   },
   "bofa": {
    "status": "ok",
-   "seen_on": "2027-01-01",
-   "ok_on": "2027-01-01"
+   "seen_on": "2027-01-02",
+   "ok_on": "2027-01-02"
   },
   "m4a": {
    "status": "ok",
-   "seen_on": "2027-01-01",
-   "ok_on": "2027-01-01"
+   "seen_on": "2027-01-02",
+   "ok_on": "2027-01-02"
   }
  },
  "feeds": {
@@ -127,28 +131,23 @@
    {
     "n": "FREE Claw Machine Bank Workshop at Home Depot on January 2, 2027",
     "u": "https://www.hunt4freebies.com/free-claw-machine-bank-workshop-at-home-depot-on-january-2-2027/",
-    "pub": "2026-12-31"
-   },
-   {
-    "n": "FREE Protein Cold Foam at Starbucks (Jan. 1-4)",
-    "u": "https://www.hunt4freebies.com/free-protein-cold-foam-at-starbucks-jan-1-4/",
-    "pub": "2026-12-31"
-   },
-   {
-    "n": "Wendy’s: Jr. Bacon Cheeseburger for Just $0.01 with App Purchase (December 30)",
-    "u": "https://www.hunt4freebies.com/wendys-jr-bacon-cheeseburger-for-just-0-01-with-app-purchase-december-30/",
-    "pub": "2026-12-30"
+    "pub": "2027-01-01"
    }
   ],
   "chains2": [
    {
-    "n": "FREE Starbucks Protein Cold Foam on Any Cold Beverage",
-    "u": "https://hip2save.com/deals/starbucks-protein-cold-foam/",
+    "n": "FREE Kids Home Depot Workshop Today ONLY (Build a Mini Claw Machine!)",
+    "u": "https://hip2save.com/deals/home-depot-kids-workshop/",
+    "pub": "2027-01-02"
+   },
+   {
+    "n": "Get an Appetizer, Entrée & Drink for Just $6.99 at Denny’s!",
+    "u": "https://hip2save.com/deals/dennys-coupon/",
     "pub": "2027-01-01"
    },
    {
-    "n": "TWO Krispy Kreme Dozens ONLY $20.27 Delivered – Today Only!",
-    "u": "https://hip2save.com/deals/krispy-kreme-coupon/",
+    "n": "Pizza Hut’s Triple Treat Box Is BACK: 2 Pizzas, Breadsticks & Dessert for Just $21.99",
+    "u": "https://hip2save.com/deals/pizza-hut-coupon-code/",
     "pub": "2027-01-01"
    }
   ],
@@ -162,6 +161,14 @@
  },
  "feed_errors": {},
  "changes": [
+  {
+   "on": "2027-01-02",
+   "id": "lacma",
+   "n": "LACMA 郡立美术馆",
+   "from": "ok",
+   "to": "pending",
+   "why": "官网上找不到原来的免费或价格说明"
+  },
   {
    "on": "2026-12-30",
    "id": "lacma",
